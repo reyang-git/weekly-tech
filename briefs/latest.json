@@ -1,74 +1,74 @@
 {
-  "generatedAt": "2026-11-09T01:18:28.165Z",
-  "weekOf": "2026-11-09",
-  "lead": "This week, the tech landscape sees significant developments in the Australian startup ecosystem, innovative product launches, and intriguing advancements in AI technology.",
+  "generatedAt": "2026-11-23T02:04:37.639Z",
+  "weekOf": "2026-11-23",
+  "lead": "This week in tech highlights significant advancements in the Australian medtech sector, innovative applications of AI, and critical insights into technology usage and security.",
   "themes": [
-    "Startups and VC Deals",
-    "Innovation and New Product Launches",
-    "AI and Emerging Technologies",
-    "Australian Tech Ecosystem",
-    "Novel Use Cases of Technology"
+    "startups and VC deals",
+    "innovation and new product launches",
+    "AI and emerging technologies",
+    "Australian tech ecosystem",
+    "novel use cases and applications of technology"
   ],
   "stories": [
     {
-      "title": "Melbourne adtech Vudoo raises $22 million Series B as in-ad checkout takes on the US",
-      "link": "https://www.startupdaily.net/topic/funding/melbourne-adtech-vudoo-raises-22-million-series-b-as-in-ad-checkout-takes-on-the-us/",
-      "summary": "Vudoo, an innovative adtech startup based in Melbourne, has successfully raised $22 million in a Series B funding round. The company aims to revolutionize the advertising space by integrating checkout capabilities directly into ads, targeting the lucrative US market. This funding will help Vudoo expand its technology and reach.",
+      "title": "Brisbane medtech lands $5 million pre-Series A to give patients back their lost voices",
+      "link": "https://www.startupdaily.net/topic/funding/brisbane-medtech-lands-5-million-pre-series-a-to-give-patients-back-their-lost-voices/",
+      "summary": "Laronix has successfully secured $5 million in pre-Series A funding aimed at developing technology that can clone lost voices from just 10 seconds of audio. This innovative approach seeks to restore communication for patients who have lost their ability to speak, potentially transforming lives and making silence obsolete. The funding will help propel their AVA technology onto the global stage.",
       "source": "Startup Daily"
     },
     {
-      "title": "Nvidia probes whether CEO Huang was target of foreign intelligence effort",
-      "link": "https://www.itnews.com.au/news/nvidia-probes-whether-ceo-huang-was-target-of-foreign-intelligence-effort-630205?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
-      "summary": "Nvidia is investigating allegations that its CEO, Jensen Huang, was targeted by foreign intelligence. This scrutiny comes amidst rising tensions and concerns over the security of AI technologies. The outcome of this investigation could have significant implications for Nvidia's leadership and its operations.",
+      "title": "AI-found Ghostscript flaw turned file uploads into remote code execution",
+      "link": "https://www.itnews.com.au/news/ai-found-ghostscript-flaw-turned-file-uploads-into-remote-code-execution-630512?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+      "summary": "A recently discovered flaw in Ghostscript, identified through AI analysis, has exposed vulnerabilities that allow for remote code execution via file uploads. This significant security issue highlights the increasing role of AI in identifying and addressing software vulnerabilities, underscoring the need for robust cybersecurity measures in tech development.",
       "source": "IT News"
     },
     {
-      "title": "SpaceXAI Grok Bot availability just keeps growing - here's which plans offer it",
-      "link": "https://www.engadget.com/2309308/spacexai-grok-bot-availability-plans/",
-      "summary": "SpaceXAI's Grok Bot is expanding its availability across various subscription plans. This AI tool is designed to assist users with multi-step tasks on cloud platforms, showcasing the growing trend of AI integration in everyday tasks. Users will need to navigate the different plans to find the best fit for their needs.",
+      "title": "This free 'Swiss Army Knife' for macOS can replace your utility apps",
+      "link": "https://www.engadget.com/2319565/vorssaint-free-swiss-army-knife-macos-replace-utility-apps/",
+      "summary": "Vorssaint, a new modular utility suite for macOS, offers a comprehensive solution that can replace multiple utility apps, streamlining user experience. By managing permissions carefully, users can unlock a powerful set of tools that enhance productivity and system performance, marking an innovative step in software utility design.",
       "source": "Engadget"
     },
     {
-      "title": "Nvidia is investigating CEO Jensen Huang over affair with alleged Chinese spy",
-      "link": "https://www.startupdaily.net/topic/people/nvidia-is-investigating-ceo-jensen-huang-over-affair-with-alleged-chinese-spy/",
-      "summary": "Nvidia's leadership is under scrutiny as CEO Jensen Huang faces an investigation related to an alleged affair with a woman suspected of being a Chinese spy. Huang has acknowledged the affair but intends to remain in his position. This situation raises concerns about corporate governance and international relations.",
-      "source": "Startup Daily"
+      "title": "The Lottery Corporation is transforming its contact centre",
+      "link": "https://www.itnews.com.au/news/the-lottery-corporation-is-transforming-its-contact-centre-630484?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+      "summary": "The Lottery Corporation is undertaking a significant transformation of its contact centre operations, driven by a successful pilot program that gained board approval. This initiative aims to enhance customer service and operational efficiency, showcasing the growing trend of digital transformation in traditional industries.",
+      "source": "IT News"
     },
     {
-      "title": "Invest Rural puts investors on a bus after Bathurst brewer raises $513,000",
-      "link": "https://www.startupdaily.net/topic/funding/invest-rural-puts-investors-on-a-bus-after-bathurst-brewer-raises-513000/",
-      "summary": "Invest Rural is taking a unique approach to connect investors with regional startups by organizing bus tours. This initiative follows a successful fundraising event for a Bathurst-based brewer, raising $513,000. It aims to bridge the gap between urban investors and rural entrepreneurs, fostering growth in the regional tech ecosystem.",
-      "source": "Startup Daily"
-    },
-    {
-      "title": "Should you make the switch to Google Pixel from Samsung Galaxy?",
-      "link": "https://www.engadget.com/2309302/switch-to-google-pixel-from-samsung-galaxy/",
-      "summary": "As smartphone users weigh their options, a comparison between Google Pixel and Samsung Galaxy highlights the advantages of Pixel devices, including faster updates and less bloatware. This analysis comes at a time when consumers are increasingly looking for efficiency and simplicity in their mobile experience.",
+      "title": "How to use AI glasses as a teleprompter",
+      "link": "https://www.engadget.com/2319553/how-to-use-ai-glasses-as-teleprompter/",
+      "summary": "Smart glasses are evolving beyond simple displays; they can now function as teleprompters. This innovative use of AI technology allows users to deliver presentations seamlessly, enhancing communication for professionals in various fields. The integration of such features represents a novel application of wearable tech.",
       "source": "Engadget"
     },
     {
-      "title": "Apps to distract you from the endless cycle of doomscrolling",
-      "link": "https://techcrunch.com/2026/11/08/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
-      "summary": "In response to the pervasive issue of doomscrolling, several apps have emerged to help users engage with more productive content. These applications aim to provide a healthier digital experience, encouraging users to step away from negative news cycles and focus on enriching activities.",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "What is the Slate Telematics Module and what can it be used for?",
-      "link": "https://www.engadget.com/2309298/what-is-slate-telematic-module-uses/",
-      "summary": "The Slate Telematics Module offers a customizable connectivity solution for Slate Trucks, allowing users to pay only for the technology they need. This minimalist approach to vehicle connectivity reflects a growing trend towards tailored tech solutions in the automotive industry.",
+      "title": "Public vs. private IP addresses: what's the difference?",
+      "link": "https://www.engadget.com/2310692/public-vs-private-ip-addresses-differences/",
+      "summary": "Understanding the difference between public and private IP addresses is crucial for network security and management. Public IPs identify networks on the internet, while private IPs are used within local networks. This distinction is essential for anyone managing home or business networks.",
       "source": "Engadget"
     },
     {
-      "title": "The one Starlink perk that gives it an edge over traditional internet",
-      "link": "https://www.engadget.com/2309293/starlink-perk-edge-over-traditional-internet-adaptibility/",
-      "summary": "Starlink continues to differentiate itself from traditional internet providers by offering unique adaptability features. While cable and fiber may excel in performance, Starlink's flexibility in varied environments positions it as a compelling choice for users in remote areas.",
+      "title": "An unseen planet past Neptune may be in Earth's weight class",
+      "link": "https://mashable.com/science/planet-x2-explained-in-solar-system",
+      "summary": "Recent studies suggest the existence of a hidden planet, potentially twice the mass of Earth, orbiting beyond Neptune. This discovery could reshape our understanding of the solar system and highlights the ongoing advancements in astronomical research and exploration.",
+      "source": "Mashable"
+    },
+    {
+      "title": "How to safely clean your PC's GPU to avoid damaging it in the process",
+      "link": "https://www.engadget.com/2319541/safely-clean-pc-gpu-avoid-damage/",
+      "summary": "Cleaning your GPU can be daunting, but it’s essential for maintaining performance. This guide provides simple, safe methods for cleaning your graphics card without causing damage, emphasizing the importance of hardware maintenance in tech longevity.",
       "source": "Engadget"
     },
     {
-      "title": "If Snap’s Specs are still ridiculously expensive, they’re also a lot more comfortable than they used to be",
-      "link": "https://techcrunch.com/2026/11/08/if-snaps-specs-are-still-ridiculously-expensive-theyre-also-a-lot-more-comfortable-than-they-used-to-be/",
-      "summary": "Snap's latest iteration of its Spectacles aims to enhance user comfort while maintaining a premium price point. This new version reflects ongoing efforts to improve wearable technology, potentially attracting more users to the augmented reality market despite the high cost.",
-      "source": "TechCrunch"
+      "title": "Get a huge discount on a huge TV for Black Friday: Save $650 on the LG 85-inch QNED at Amazon",
+      "link": "https://mashable.com/tech/nov-22-lg-85-inch-qned-ai-4k-tv-early-black-friday-deal",
+      "summary": "As Black Friday approaches, major discounts are hitting the market, including a significant $650 off the LG 85-inch QNED AI 4K Smart TV. This deal reflects the increasing consumer interest in high-quality home entertainment technology and the competitive landscape of electronics retail.",
+      "source": "Mashable"
+    },
+    {
+      "title": "We haven’t seen the last of the major tech outages",
+      "link": "https://www.theverge.com/tech/1039851/major-tech-outages",
+      "summary": "Recent widespread outages affecting major tech services highlight vulnerabilities in our reliance on digital infrastructure. Experts warn that as technology evolves, so too will the challenges, necessitating ongoing investment in cybersecurity and system upgrades to prevent future disruptions.",
+      "source": "The Verge"
     }
   ]
 }
