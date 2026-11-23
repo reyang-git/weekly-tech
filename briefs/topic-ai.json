@@ -1,56 +1,56 @@
 {
-  "generatedAt": "2026-11-16T09:57:29.423Z",
+  "generatedAt": "2026-11-23T10:57:34.211Z",
   "topic": "AI",
-  "weekOf": "2026-11-16",
-  "lead": "The landscape of artificial intelligence continues to evolve rapidly, with significant developments from major tech companies, regulatory changes, and emerging challenges in ethics and safety.",
+  "weekOf": "2026-11-23",
+  "lead": "AI continues to shape various sectors, from governance and military concerns to innovative applications in business and mathematics.",
   "stories": [
     {
-      "title": "Nvidia, OpenAI and Anthropic to be named AI national champions, WSJ reports",
-      "link": "https://thenextweb.com/news/ai-national-champions-nvidia-openai-anthropic-trump",
-      "summary": "The Trump administration plans to designate Nvidia, OpenAI, and Anthropic as AI national champions to bolster U.S. firms against Chinese competition. This initiative aims to enhance the global presence of American AI companies. The announcement is expected to include over two dozen firms as part of this strategic move.",
+      "title": "Governors want federal AI rules that leave states room to protect residents",
+      "link": "https://thenextweb.com/news/governors-ai-principles-federal-state-roles-nga",
+      "summary": "A bipartisan group of US governors is advocating for a federal framework on AI that allows individual states to maintain authority over local protections. The National Governors Association has outlined principles that emphasize the need for federal oversight while ensuring states can safeguard their residents against potential risks associated with AI technologies.",
       "source": "The Next Web"
     },
     {
-      "title": "Congress wants to tighten export rules on AI chips after Nvidia spy scandal",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china",
-      "summary": "In the wake of a scandal involving Nvidia's former CEO and alleged espionage, Congress is considering stricter regulations on the export of AI chips. Both parties are pushing for measures to ensure national security and prevent sensitive technology from falling into the wrong hands.",
-      "source": "The Verge"
+      "title": "China’s military fears US AI could expose its nuclear missiles, NYT reports",
+      "link": "https://thenextweb.com/news/china-military-ai-nuclear-deterrent-90-seconds-nyt",
+      "summary": "Reports indicate that Chinese military researchers are concerned that advancements in US AI technology could compromise the security of China's nuclear arsenal. The New York Times highlights fears that AI could significantly reduce the time needed to locate and target these missiles, raising tensions in the geopolitical landscape.",
+      "source": "The Next Web"
     },
     {
-      "title": "Apple needs your help to make health AI better",
-      "link": "https://mashable.com/life/apple-health-ai-study",
-      "summary": "Apple is launching a new app aimed at improving AI in health by gathering user feedback on health-related AI tools. This initiative seeks to evaluate how effectively these tools respond to medical inquiries and enhance their usability for everyday users.",
-      "source": "Mashable"
-    },
-    {
-      "title": "Reports of AI-related child sexual abuse material rise 8,400% in two years, data shows",
-      "link": "https://www.theguardian.com/technology/2026/nov/16/ai-related-child-sexual-abuse-material-rise-exploitation-deepfakes",
-      "summary": "A shocking report reveals that the use of AI in the creation of child sexual abuse material has surged by over 8,400% in just two years. This alarming trend has prompted calls for governments to treat it as a public health emergency and take urgent action to combat the exploitation.",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Elon Musk joins 165,000 others calling for Nvidia to bring back Jensen Huang in open letter",
-      "link": "https://www.theguardian.com/technology/2026/nov/16/elon-musk-tech-execs-open-letter-jensen-huang-return-nvidia-ceo",
-      "summary": "Elon Musk and other tech leaders are advocating for the reinstatement of Jensen Huang as CEO of Nvidia following his recent ousting. The situation has sparked widespread debate about leadership stability in the AI sector and its implications for the industry.",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Your AI is smarter. Is your business still working the same way?",
-      "link": "https://www.cio.com/article/4248443/your-ai-is-smarter-is-your-business-still-working-the-same-way.html",
-      "summary": "Despite advancements in AI capabilities, many businesses are struggling to adapt their workflows accordingly. This article discusses how organizations can better integrate AI into their processes to enhance overall performance rather than just speeding up individual tasks.",
+      "title": "3 key answers for CIOs as trust in AI still raises questions",
+      "link": "https://www.cio.com/article/4249799/3-key-answers-for-cios-as-trust-in-ai-still-raises-questions.html",
+      "summary": "The 2026 AI Trust Index reveals persistent concerns among CIOs regarding trust in AI technologies. Key findings indicate that trust diminishes as AI initiatives progress through their lifecycle, highlighting the importance of governance and transparency in AI applications to build confidence among users and stakeholders.",
       "source": "CIO"
     },
     {
-      "title": "Alibaba launches Qwen4-Max flagship AI model without open weights",
-      "link": "https://thenextweb.com/news/alibaba-launches-qwen4-max-flagship-ai-model-without-open-weights",
-      "summary": "Alibaba has introduced its latest AI model, Qwen4-Max, which is designed to assist in various work and creative tasks. However, the company has opted to keep the model's weights closed, raising questions about accessibility and collaboration in AI development.",
+      "title": "AI-found Ghostscript flaw turned file uploads into remote code execution",
+      "link": "https://www.itnews.com.au/news/ai-found-ghostscript-flaw-turned-file-uploads-into-remote-code-execution-630512?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+      "summary": "A recently discovered flaw in Ghostscript, identified through AI analysis, has allowed for remote code execution via file uploads. This highlights the dual-edged nature of AI in cybersecurity, where it can both enhance security measures and expose vulnerabilities.",
+      "source": "IT News"
+    },
+    {
+      "title": "Dwelly’s AI agents now complete 55% of the steps in letting a UK home",
+      "link": "https://thenextweb.com/news/dwelly-ai-agents-55-percent-tenancy-steps-lifshits",
+      "summary": "Dwelly has successfully implemented AI agents that now handle over half of the processes involved in renting a home in the UK, significantly reducing the need for human intervention. This advancement showcases the potential of AI to streamline real estate transactions and improve efficiency in property management.",
       "source": "The Next Web"
     },
     {
-      "title": "Apple launches new app to study how people use AI for health",
-      "link": "https://techcrunch.com/2026/11/15/apple-launches-new-app-to-study-how-people-use-ai-for-health/",
-      "summary": "Apple has launched a new app aimed at studying user interactions with AI health tools. The initiative seeks to gather data on the effectiveness of these tools in providing medical information and improving user experience.",
-      "source": "TechCrunch"
+      "title": "Holy Grail: Mathematician says he has solved a 167-year-old problem using AI",
+      "link": "https://www.smh.com.au/technology/holy-grail-mathematician-says-he-has-solved-a-167-year-old-problem-using-ai-20261123-p61gbx.html?ref=rss&utm_medium=rss&utm_source=rss_technology",
+      "summary": "A mathematician claims to have solved the Riemann Hypothesis, a longstanding mathematical conundrum, with the assistance of AI. This breakthrough, if validated, could have profound implications for number theory and the field of mathematics as a whole.",
+      "source": "Sydney Morning Herald"
+    },
+    {
+      "title": "Endor Labs CEO warns AI is making enterprise patching more dangerous",
+      "link": "https://thenextweb.com/news/endor-labs-ceo-ai-cyberattacks-enterprise-patching-dangerous",
+      "summary": "The CEO of Endor Labs warns that the rise of AI in cybersecurity is creating new risks in enterprise environments, particularly regarding software patching. As AI accelerates the pace of cyberattacks, companies must adapt their strategies to manage the complexities introduced by these technologies.",
+      "source": "The Next Web"
+    },
+    {
+      "title": "Claude, Copilot and Agentforce are ready. Are your SAP and ServiceNow platforms ready?",
+      "link": "https://www.cio.com/article/4251456/claude-copilot-and-agentforce-are-ready-are-your-sap-and-servicenow-platforms-ready.html",
+      "summary": "As AI agents become increasingly integrated into enterprise operations, organizations must ensure their underlying platforms are prepared to support these technologies. The article discusses the importance of aligning AI initiatives with foundational systems to maximize efficiency and effectiveness.",
+      "source": "CIO"
     }
   ]
 }
