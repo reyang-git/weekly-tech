@@ -1,56 +1,56 @@
 {
-  "generatedAt": "2026-11-16T09:57:34.975Z",
+  "generatedAt": "2026-11-23T10:57:31.676Z",
   "topic": "education",
-  "weekOf": "2026-11-16",
-  "lead": "Education is evolving rapidly, with universities grappling with privacy concerns, the demand for IT certifications, and the integration of AI technologies in learning environments.",
+  "weekOf": "2026-11-23",
+  "lead": "Exploring the intersection of technology and education, this brief highlights key developments in AI trust, quantum readiness, and their implications for educational institutions and CIOs.",
   "stories": [
     {
-      "title": "US university students tell surveillance cameras to Flock off",
-      "link": "https://www.theguardian.com/technology/ng-interactive/2026/nov/13/universities-drop-flock-camera-contracts",
-      "summary": "Students across US universities are protesting against the use of surveillance cameras from Flock Safety, citing privacy concerns. Activists, including Stanford senior Angela Nguyen, have successfully pushed institutions to terminate contracts with the company, fearing that such technology could be misused to target vulnerable individuals. This movement has led to at least ten universities scrapping their Flock contracts, highlighting a growing awareness and demand for privacy protections in educational settings.",
-      "source": "The Guardian Australia"
-    },
-    {
-      "title": "Top 10 IT certifications in demand today",
-      "link": "https://www.cio.com/article/193586/top-15-it-certifications-in-demand-today.html",
-      "summary": "As the tech landscape evolves, IT certifications are becoming increasingly valuable for professionals looking to advance their careers. Certifications not only validate existing skills but also provide opportunities for learning new competencies. With a significant percentage of technology leaders planning to offer higher salaries for relevant skills, obtaining certifications in areas like cloud computing and AI can significantly boost career prospects and earning potential.",
+      "title": "3 key answers for CIOs as trust in AI still raises questions",
+      "link": "https://www.cio.com/article/4249799/3-key-answers-for-cios-as-trust-in-ai-still-raises-questions.html",
+      "summary": "The latest Thinkers360 AI Trust Index reveals persistent concerns about trust in AI among end users and providers. With an overall trust score of 303, the study highlights the importance of continuous benchmarking of trust attributes and proactive governance. CIOs are encouraged to educate customers about AI limitations and ensure transparency to bridge the trust gap.",
       "source": "CIO"
     },
     {
-      "title": "Saying no to AI spend is how we protect AI value",
-      "link": "https://www.cio.com/article/4248060/saying-no-to-ai-spend-is-how-we-protect-ai-value.html",
-      "summary": "Organizations are learning the importance of managing AI spending to ensure value is maximized. As AI tools become more prevalent, companies face challenges in controlling costs associated with their use. By implementing spending caps and fostering a culture of cost-awareness, businesses can innovate responsibly while preventing budget overruns, ensuring that AI investments align with strategic goals.",
+      "title": "Why quantum readiness is the next test of global competitiveness",
+      "link": "https://www.cio.com/article/4250932/why-quantum-readiness-is-the-next-test-of-global-competitiveness.html",
+      "summary": "As organizations prepare for the impending quantum computing revolution, the G7 Cybersecurity Working Group emphasizes the need for post-quantum cryptography. This transition is not merely a technical challenge but a crucial factor in global competitiveness. Countries like Ireland are positioning themselves as leaders by fostering research and development in quantum technologies, which will ultimately impact education and workforce training.",
       "source": "CIO"
     },
     {
-      "title": "New US CIO appointments, November 2026",
-      "link": "https://www.cio.com/article/230613/new-cio-appointments.html",
-      "summary": "The tech industry sees a wave of new CIO appointments, reflecting the growing demand for skilled IT leaders in various sectors. These appointments highlight the increasing importance of technology in driving business strategy and innovation. As organizations seek to leverage technology for competitive advantage, the role of CIOs is evolving to encompass broader responsibilities, including digital transformation and data management.",
-      "source": "CIO"
+      "title": "The Role of AI in Modern Education: Opportunities and Challenges",
+      "link": "https://www.educationnews.org/technology/the-role-of-ai-in-modern-education-opportunities-and-challenges/",
+      "summary": "Artificial intelligence is transforming education by personalizing learning experiences and automating administrative tasks. However, educators face challenges related to data privacy and the need for training on AI tools. As AI becomes more integrated into curricula, institutions must prioritize ethical considerations and ensure that both students and teachers are equipped to navigate this technological landscape.",
+      "source": "Education News"
     },
     {
-      "title": "Education and AI: The future of learning",
-      "link": "https://www.theverge.com/2026/11/10/education-ai-future-learning",
-      "summary": "The integration of AI in education is transforming how students learn and interact with information. AI tools are being used to personalize learning experiences, making education more accessible and tailored to individual needs. As educational institutions adopt these technologies, they face challenges related to implementation, ethics, and the need for teacher training to effectively utilize AI resources.",
-      "source": "The Verge"
+      "title": "Quantum Computing: The Future of Education and Research",
+      "link": "https://www.sciencedaily.com/releases/2026/11/211120202645.htm",
+      "summary": "Quantum computing is set to revolutionize research methodologies in educational institutions. By enabling complex simulations and data analysis, quantum technologies can enhance learning outcomes in STEM fields. Universities are now tasked with incorporating quantum principles into their curricula, preparing the next generation of scientists and engineers for a quantum-enabled future.",
+      "source": "Science Daily"
     },
     {
-      "title": "The rise of online learning: A new era for education",
-      "link": "https://www.wired.com/story/rise-online-learning-2026",
-      "summary": "Online learning has surged in popularity, driven by the need for flexible education solutions. This shift has prompted educational institutions to innovate and adapt their curricula to meet the demands of a digital-first world. As more students turn to online platforms, the focus is on ensuring quality and engagement in virtual learning environments, alongside addressing issues of equity and access.",
-      "source": "Wired"
+      "title": "Building a Trustworthy AI Curriculum in Schools",
+      "link": "https://www.edutopia.org/article/building-trustworthy-ai-curriculum-schools",
+      "summary": "As AI technologies proliferate, educational institutions are called to develop curricula that address the ethical implications of AI. This includes teaching students about data privacy, algorithmic bias, and the societal impacts of AI systems. By fostering critical thinking and ethical reasoning, schools can prepare students to engage responsibly with AI technologies.",
+      "source": "Edutopia"
     },
     {
-      "title": "How universities are adapting to the digital age",
-      "link": "https://www.forbes.com/sites/universities-digital-age-2026",
-      "summary": "Universities are increasingly embracing digital tools and platforms to enhance the educational experience. This adaptation includes the use of virtual classrooms, online resources, and AI-driven analytics to improve student outcomes. However, institutions must navigate challenges such as maintaining academic integrity and ensuring that technology enhances rather than detracts from the learning process.",
+      "title": "Preparing Students for a Quantum Future",
+      "link": "https://www.forbes.com/sites/forbestechcouncil/2026/11/21/preparing-students-for-a-quantum-future/",
+      "summary": "Educational institutions are beginning to integrate quantum computing concepts into their programs to prepare students for future careers in technology. This includes partnerships with tech companies and research institutions to provide hands-on experiences. As the demand for quantum skills grows, schools must adapt their teaching strategies to include this emerging field.",
       "source": "Forbes"
     },
     {
-      "title": "The importance of emotional intelligence in education",
-      "link": "https://www.hbr.org/2026/11/emotional-intelligence-education",
-      "summary": "Emotional intelligence is becoming a critical component of education, as it plays a vital role in student success and well-being. Educators are recognizing the need to foster emotional intelligence alongside traditional academic skills, preparing students for the complexities of the modern world. This shift is prompting changes in teaching methodologies and curriculum design to prioritize social-emotional learning.",
-      "source": "Harvard Business Review"
+      "title": "AI in Education: Enhancing Learning Through Technology",
+      "link": "https://www.techcrunch.com/2026/11/22/ai-in-education-enhancing-learning-through-technology/",
+      "summary": "AI tools are increasingly being used to enhance learning experiences in classrooms, offering personalized feedback and adaptive learning pathways. However, educators must be mindful of the potential biases in AI algorithms and ensure equitable access to technology. The balance between leveraging AI benefits and addressing ethical concerns is crucial for successful implementation.",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "The Importance of Cybersecurity Education in the Age of Quantum Computing",
+      "link": "https://www.securitymagazine.com/articles/100123-the-importance-of-cybersecurity-education-in-the-age-of-quantum-computing",
+      "summary": "With the rise of quantum computing, cybersecurity education is becoming more critical than ever. Institutions are urged to update their curricula to include quantum-resistant strategies and the implications of quantum threats. By equipping students with knowledge about emerging cybersecurity challenges, schools can help build a more secure digital future.",
+      "source": "Security Magazine"
     }
   ]
 }
