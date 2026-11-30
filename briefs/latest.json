@@ -1,74 +1,74 @@
 {
-  "generatedAt": "2026-11-23T02:04:37.639Z",
-  "weekOf": "2026-11-23",
-  "lead": "This week in tech highlights significant advancements in the Australian medtech sector, innovative applications of AI, and critical insights into technology usage and security.",
+  "generatedAt": "2026-11-30T03:01:36.440Z",
+  "weekOf": "2026-11-30",
+  "lead": "This week in tech highlights significant developments in the Australian tech ecosystem, including startups facing challenges due to tax changes, innovative AI applications, and exciting product launches.",
   "themes": [
-    "startups and VC deals",
-    "innovation and new product launches",
+    "Startups and VC deals",
+    "Innovation and new product launches",
     "AI and emerging technologies",
     "Australian tech ecosystem",
-    "novel use cases and applications of technology"
+    "Novel use cases and applications of technology"
   ],
   "stories": [
     {
-      "title": "Brisbane medtech lands $5 million pre-Series A to give patients back their lost voices",
-      "link": "https://www.startupdaily.net/topic/funding/brisbane-medtech-lands-5-million-pre-series-a-to-give-patients-back-their-lost-voices/",
-      "summary": "Laronix has successfully secured $5 million in pre-Series A funding aimed at developing technology that can clone lost voices from just 10 seconds of audio. This innovative approach seeks to restore communication for patients who have lost their ability to speak, potentially transforming lives and making silence obsolete. The funding will help propel their AVA technology onto the global stage.",
+      "title": "Budget brain drain: 1 in 8 funded founders say they’re looking to move overseas after Labor’s tax changes",
+      "link": "https://www.startupdaily.net/topic/politics-news-analysis/budget-brain-drain-1-in-8-funded-founders-say-theyre-looking-to-move-overseas-after-labors-tax-changes/",
+      "summary": "A recent survey reveals that 6% of Australian founders plan to relocate overseas due to changes in the federal budget affecting taxation. This figure doubles among those with venture capital funding, highlighting a potential brain drain in the Australian startup ecosystem.",
       "source": "Startup Daily"
     },
     {
-      "title": "AI-found Ghostscript flaw turned file uploads into remote code execution",
-      "link": "https://www.itnews.com.au/news/ai-found-ghostscript-flaw-turned-file-uploads-into-remote-code-execution-630512?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
-      "summary": "A recently discovered flaw in Ghostscript, identified through AI analysis, has exposed vulnerabilities that allow for remote code execution via file uploads. This significant security issue highlights the increasing role of AI in identifying and addressing software vulnerabilities, underscoring the need for robust cybersecurity measures in tech development.",
+      "title": "Q&A: EY’s Colin McNeil on AI, global ambition and the next chapter of Australian entrepreneurship",
+      "link": "https://www.startupdaily.net/partner-content/eys-colin-mcneil-on-the-next-chapter-of-australian-entrepreneurship/",
+      "summary": "Colin McNeil from EY discusses the evolving landscape of Australian entrepreneurship, emphasizing the importance of a global mindset and the integration of AI in business strategies. He highlights how emerging technologies are reshaping opportunities for startups.",
+      "source": "Startup Daily"
+    },
+    {
+      "title": "Australian Retirement Trust pilots AI for call quality assurance checks",
+      "link": "https://www.itnews.com.au/news/australian-retirement-trust-pilots-ai-for-call-quality-assurance-checks-630524?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+      "summary": "The Australian Retirement Trust is testing AI technology to enhance call quality assurance in its contact center operations. This pilot project aims to improve customer service and operational efficiency through advanced analytics.",
       "source": "IT News"
     },
     {
-      "title": "This free 'Swiss Army Knife' for macOS can replace your utility apps",
-      "link": "https://www.engadget.com/2319565/vorssaint-free-swiss-army-knife-macos-replace-utility-apps/",
-      "summary": "Vorssaint, a new modular utility suite for macOS, offers a comprehensive solution that can replace multiple utility apps, streamlining user experience. By managing permissions carefully, users can unlock a powerful set of tools that enhance productivity and system performance, marking an innovative step in software utility design.",
-      "source": "Engadget"
-    },
-    {
-      "title": "The Lottery Corporation is transforming its contact centre",
-      "link": "https://www.itnews.com.au/news/the-lottery-corporation-is-transforming-its-contact-centre-630484?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
-      "summary": "The Lottery Corporation is undertaking a significant transformation of its contact centre operations, driven by a successful pilot program that gained board approval. This initiative aims to enhance customer service and operational efficiency, showcasing the growing trend of digital transformation in traditional industries.",
+      "title": "VicRoads modernises its event streaming platform",
+      "link": "https://www.itnews.com.au/news/vicroads-modernises-its-event-streaming-platform-630561?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+      "summary": "VicRoads has upgraded its event streaming platform as part of a broader initiative to modernize its systems. This move is expected to enhance service delivery and improve user experience for the public.",
       "source": "IT News"
     },
     {
-      "title": "How to use AI glasses as a teleprompter",
-      "link": "https://www.engadget.com/2319553/how-to-use-ai-glasses-as-teleprompter/",
-      "summary": "Smart glasses are evolving beyond simple displays; they can now function as teleprompters. This innovative use of AI technology allows users to deliver presentations seamlessly, enhancing communication for professionals in various fields. The integration of such features represents a novel application of wearable tech.",
-      "source": "Engadget"
+      "title": "Samsung Galaxy S27: Plus, Pro and Ultra? Here’s Everything We Know So Far",
+      "link": "https://www.cnet.com/tech/mobile/samsung-galaxy-s27-plus-pro-and-ultra-heres-everything-we-know-so-far/",
+      "summary": "The upcoming Samsung Galaxy S27 series is generating buzz with anticipated features and specifications. Rumors suggest significant upgrades in camera technology and processing power, aiming to set new standards in the smartphone market.",
+      "source": "CNET"
     },
     {
-      "title": "Public vs. private IP addresses: what's the difference?",
-      "link": "https://www.engadget.com/2310692/public-vs-private-ip-addresses-differences/",
-      "summary": "Understanding the difference between public and private IP addresses is crucial for network security and management. Public IPs identify networks on the internet, while private IPs are used within local networks. This distinction is essential for anyone managing home or business networks.",
-      "source": "Engadget"
-    },
-    {
-      "title": "An unseen planet past Neptune may be in Earth's weight class",
-      "link": "https://mashable.com/science/planet-x2-explained-in-solar-system",
-      "summary": "Recent studies suggest the existence of a hidden planet, potentially twice the mass of Earth, orbiting beyond Neptune. This discovery could reshape our understanding of the solar system and highlights the ongoing advancements in astronomical research and exploration.",
-      "source": "Mashable"
-    },
-    {
-      "title": "How to safely clean your PC's GPU to avoid damaging it in the process",
-      "link": "https://www.engadget.com/2319541/safely-clean-pc-gpu-avoid-damage/",
-      "summary": "Cleaning your GPU can be daunting, but it’s essential for maintaining performance. This guide provides simple, safe methods for cleaning your graphics card without causing damage, emphasizing the importance of hardware maintenance in tech longevity.",
-      "source": "Engadget"
-    },
-    {
-      "title": "Get a huge discount on a huge TV for Black Friday: Save $650 on the LG 85-inch QNED at Amazon",
-      "link": "https://mashable.com/tech/nov-22-lg-85-inch-qned-ai-4k-tv-early-black-friday-deal",
-      "summary": "As Black Friday approaches, major discounts are hitting the market, including a significant $650 off the LG 85-inch QNED AI 4K Smart TV. This deal reflects the increasing consumer interest in high-quality home entertainment technology and the competitive landscape of electronics retail.",
-      "source": "Mashable"
-    },
-    {
-      "title": "We haven’t seen the last of the major tech outages",
-      "link": "https://www.theverge.com/tech/1039851/major-tech-outages",
-      "summary": "Recent widespread outages affecting major tech services highlight vulnerabilities in our reliance on digital infrastructure. Experts warn that as technology evolves, so too will the challenges, necessitating ongoing investment in cybersecurity and system upgrades to prevent future disruptions.",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "summary": "Nvidia's CEO Jensen Huang is set to testify in front of Congress regarding the company's operations and its ties to international affairs. This testimony could have implications for the future of AI regulation and technology exports.",
       "source": "The Verge"
+    },
+    {
+      "title": "Amazon Cyber Monday deals are live: Save on Echo devices, Fire TVs, Kindles, and more",
+      "link": "https://mashable.com/tech/cyber-monday-best-amazon-deals-2026",
+      "summary": "Amazon has launched its Cyber Monday deals, offering significant discounts on a range of products including Echo devices, Fire TVs, and Kindles. The sales are expected to attract a large number of consumers looking for holiday bargains.",
+      "source": "Mashable"
+    },
+    {
+      "title": "Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
+      "link": "https://www.wired.com/story/cyber-monday-apple-deals-11-29-2026/",
+      "summary": "Apple is offering substantial discounts on popular products like AirPods, iPads, and MacBooks for Cyber Monday. These deals are part of a broader trend of significant holiday discounts across the tech industry.",
+      "source": "Wired"
+    },
+    {
+      "title": "The best Cyber Monday SSD, microSD, and flash drive deals let you reup on memory",
+      "link": "https://mashable.com/tech/cyber-monday-best-ssd-deals-2026",
+      "summary": "This Cyber Monday, consumers can find excellent deals on SSDs, microSD cards, and flash drives, addressing the ongoing demand for storage solutions in an increasingly digital world.",
+      "source": "Mashable"
+    },
+    {
+      "title": "The best free Cyber Monday deals: How to get Kindle+, Audible, Apple Music, gift cards, and more at zero cost",
+      "link": "https://mashable.com/tech/cyber-monday-best-free-deals-2026",
+      "summary": "Shoppers can take advantage of several free offers this Cyber Monday, including memberships for Kindle+, Audible, and Apple Music. These deals provide an opportunity for consumers to explore new services without financial commitment.",
+      "source": "Mashable"
     }
   ]
 }
