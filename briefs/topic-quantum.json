@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-11-23T10:57:33.171Z",
+  "generatedAt": "2026-11-30T11:57:40.193Z",
   "topic": "quantum",
-  "weekOf": "2026-11-23",
-  "lead": "As quantum technology rapidly advances, organizations are urged to prepare for a future where quantum computing could disrupt existing encryption methods. This readiness is becoming a critical factor in global competitiveness and investment strategies.",
+  "weekOf": "2026-11-30",
+  "lead": "Recent advancements in quantum technology are reshaping the landscape of computing and cybersecurity, with significant investments and strategic considerations emerging in the sector.",
   "stories": [
     {
-      "title": "Why quantum readiness is the next test of global competitiveness",
-      "link": "https://www.cio.com/article/4250932/why-quantum-readiness-is-the-next-test-of-global-competitiveness.html",
-      "summary": "The G7 Cybersecurity Working Group emphasizes the need for organizations to prepare for the quantum threat, particularly in post-quantum cryptography. This preparation is not merely a compliance issue but a vital aspect of business resilience, affecting investment decisions and operational security. Companies are encouraged to start assessing their cryptographic dependencies and to build 'crypto-agility' to adapt to evolving threats.",
-      "source": "CIO"
+      "title": "Nvidia and AMD back UK quantum startup Riverlane’s $140M round",
+      "link": "https://thenextweb.com/news/riverlane-series-d-140m",
+      "summary": "British quantum startup Riverlane has successfully raised $140 million in a Series D funding round, elevating its valuation to over $1.2 billion. The funding was led by Planet First Partners, with notable contributions from Nvidia, AMD Ventures, and Rigetti Computing. This investment highlights the growing interest and confidence in quantum computing technologies and their potential applications.",
+      "source": "The Next Web"
     },
     {
-      "title": "National Reconstruction Fund tips another $10 million into Quantum Brilliance",
-      "link": "https://www.startupdaily.net/topic/funding/national-reconstruction-fund-tips-another-10-million-into-quantum-brilliance/",
-      "summary": "The National Reconstruction Fund has invested an additional $10 million into Quantum Brilliance, a company focused on developing diamond-based quantum computing technology. This funding increases the total backing to $23 million, highlighting the Australian government's commitment to fostering quantum innovation and supporting startups in this emerging field.",
-      "source": "Startup Daily"
+      "title": "Rethinking resilience in a dynamic digital world",
+      "link": "https://www.cio.com/article/4252166/rethinking-resilience-in-a-dynamic-digital-world.html",
+      "summary": "As organizations adapt to evolving cyber threats, the role of quantum computing in cybersecurity is becoming increasingly critical. A recent PwC survey indicates that only 21% of organizations are implementing quantum-resistant security measures, exposing a significant gap in preparedness. This highlights the urgent need for businesses to integrate quantum considerations into their cybersecurity strategies.",
+      "source": "CIO"
     }
   ]
 }
