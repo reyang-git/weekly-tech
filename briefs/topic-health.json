@@ -1,56 +1,56 @@
 {
-  "generatedAt": "2026-11-16T09:57:32.596Z",
+  "generatedAt": "2026-11-30T11:57:42.448Z",
   "topic": "health",
-  "weekOf": "2026-11-16",
-  "lead": "Apple is making strides in improving AI health tools through user collaboration, while alarming trends in AI-related child exploitation highlight urgent public health concerns.",
+  "weekOf": "2026-11-30",
+  "lead": "Explore the latest advancements and challenges in health technology, including cybersecurity in healthcare, fitness tracking innovations, and emerging health-focused devices.",
   "stories": [
     {
-      "title": "Apple needs your help to make health AI better",
-      "link": "https://mashable.com/life/apple-health-ai-study",
-      "summary": "Apple is launching a new app aimed at evaluating how users interact with AI health tools, seeking participant feedback to enhance these technologies. The initiative is part of Apple's broader commitment to improving health-related AI applications, which could have significant implications for personal healthcare management.",
-      "source": "Mashable"
+      "title": "7 Pro Tips to Get More Out of the Google Health App",
+      "link": "https://www.wired.com/story/7-pro-tips-to-get-more-out-of-the-google-health-app/",
+      "summary": "Google has transitioned from its previous fitness tracking software to the Google Health app, which offers a more integrated approach to health monitoring. This article provides seven tips to maximize the app's capabilities, helping users better track their fitness and health metrics. The guide emphasizes utilizing the app's features to enhance personal health management.",
+      "source": "Wired"
     },
     {
-      "title": "Apple's new research app is designed to make AI health tools more user-friendly",
-      "link": "https://www.engadget.com/2317303/apple-new-research-app-designed-to-make-ai-health-tools-user-friendly/",
-      "summary": "The new research app from Apple aims to gather insights on user interactions with AI health tools, focusing on improving their usability and effectiveness. This study is crucial as AI continues to play a larger role in health management, potentially transforming how users access and interpret medical information.",
-      "source": "Engadget"
+      "title": "The patient safety divide: When cyber threats become clinical hazards",
+      "link": "https://www.cio.com/article/4253385/the-patient-safety-divide-when-cyber-threats-become-clinical-hazards.html",
+      "summary": "As healthcare systems become increasingly interconnected, the risks associated with cybersecurity breaches extend beyond data theft to include potential threats to patient safety. This article discusses the urgent need for healthcare organizations to bridge the gap between IT security and operational resilience to protect against cyber threats that can disrupt clinical care.",
+      "source": "CIO"
     },
     {
-      "title": "Apple Launches New App to Study How People Use AI for Health",
-      "link": "https://www.cnet.com/health/apple-launches-ai-health-app-study/",
-      "summary": "Apple's latest app is designed to study user engagement with AI health tools, allowing participants to ask medical questions and evaluate the responses. This research aims to refine AI interactions, ensuring they meet user needs and enhance healthcare accessibility.",
-      "source": "CNET"
+      "title": "Lead azide detonation sends clouds over Iowa as questions of health risks swirl",
+      "link": "https://arstechnica.com/health/2026/11/army-detonates-tons-of-lead-azide-as-local-residents-brace-for-toxic-plume/",
+      "summary": "Following the detonation of lead azide by the army in Iowa, concerns have arisen regarding potential health risks from the resulting toxic plume. The incident has prompted discussions about environmental safety and the health implications for local residents, highlighting the need for stringent safety protocols in hazardous materials handling.",
+      "source": "Ars Technica"
     },
     {
-      "title": "Reports of AI-related child sexual abuse material rise 8,400% in two years, data shows",
-      "link": "https://www.theguardian.com/technology/2026/nov/16/ai-related-child-sexual-abuse-material-rise-exploitation-deepfakes",
-      "summary": "A staggering increase of 8,400% in AI-related child sexual abuse material has been reported over the past two years, prompting calls for governments to treat this issue as a public health emergency. The data highlights the dark side of AI technology and the urgent need for regulatory measures to protect vulnerable populations.",
-      "source": "The Guardian"
-    },
-    {
-      "title": "Apple’s new study looks to improve the effectiveness of AI health tools",
-      "link": "https://www.theverge.com/tech/1033355/apples-new-study-looks-to-improve-the-effectiveness-of-ai-health-tools",
-      "summary": "Apple's new initiative, in collaboration with OpenEvidence, seeks to enhance the performance of conversational AI health tools. By collecting user feedback on the accuracy and relevance of AI responses to medical inquiries, the study aims to refine these technologies for better healthcare outcomes.",
-      "source": "The Verge"
-    },
-    {
-      "title": "High-Protein Packaged Foods May Not Be As Healthy As They Look",
-      "link": "https://lifehacker.com/is-added-protein-in-packaged-food-really-healthier?utm_medium=RSS",
-      "summary": "A recent analysis reveals that many high-protein packaged foods may not be as beneficial as they appear, often containing unhealthy additives. This underscores the importance of scrutinizing food labels and understanding nutritional content to make informed dietary choices.",
+      "title": "Garmin Forerunner 265 Is $150 Off in This Early Cyber Monday Sale",
+      "link": "https://lifehacker.com/tech/garmin-forerunner-265-early-cyber-monday-2026?utm_medium=RSS",
+      "summary": "The Garmin Forerunner 265, a popular fitness watch, is currently on sale, offering significant savings for those looking to enhance their health tracking capabilities. This device is known for its advanced features that support runners and fitness enthusiasts, making it a valuable tool for anyone serious about their health and fitness goals.",
       "source": "Lifehacker"
     },
     {
-      "title": "Are walking pads worth it? We put the best under-desk treadmills to the test",
-      "link": "https://www.theguardian.com/thefilter/2025/apr/03/best-walking-pads-under-desk-treadmills-uk",
-      "summary": "Walking pads and under-desk treadmills are gaining popularity as solutions for maintaining physical activity during sedentary work hours. This review evaluates their effectiveness and practicality, suggesting that even small increments of movement can significantly benefit overall health.",
-      "source": "The Guardian Australia"
+      "title": "5 new Apple Health features you should try in iOS 27.3 – if your phone qualifies",
+      "link": "https://www.zdnet.com/health/apple-health-ios-27-3-ai-features-compatible-iphones/",
+      "summary": "Apple's latest iOS update introduces new features to the Health app that enhance user experience and health tracking. The article outlines these features, which include advanced metrics and AI-driven insights, encouraging users to explore the full potential of their health data. Compatibility with specific iPhone models is also discussed.",
+      "source": "ZDNet"
     },
     {
-      "title": "All the Health and Fitness Products You Didn't Realize You Could Buy With HSA Funds",
-      "link": "https://lifehacker.com/health/health-and-fitness-products-hsa-fsa-funds?utm_medium=RSS",
-      "summary": "Many health and fitness products can be purchased using Health Savings Account (HSA) funds, which can help consumers make better financial decisions regarding their health. This article highlights various eligible products, encouraging proactive health management.",
-      "source": "Lifehacker"
+      "title": "AI needs $4.2 trillion in new revenue. Which industries could create it?",
+      "link": "https://www.cio.com/article/4251589/ai-needs-4-2-trillion-in-new-revenue-which-industries-could-create-it.html",
+      "summary": "The article examines how various industries, particularly healthcare, could generate new revenue streams to support the burgeoning AI market. It highlights the potential for AI to revolutionize healthcare through innovations like AI-driven drug discovery and personalized medicine, emphasizing the economic implications of these advancements.",
+      "source": "CIO"
+    },
+    {
+      "title": "Your AI incident clock is already running. The US-China channel hasn’t said what starts it",
+      "link": "https://www.cio.com/article/4252273/your-ai-incident-clock-is-already-running-the-us-china-channel-hasnt-said-what-starts-it.html",
+      "summary": "This article discusses the regulatory landscape surrounding AI incidents, particularly in healthcare, where timely reporting is crucial for patient safety. It outlines the responsibilities of companies in managing AI risks and the implications of regulatory frameworks on healthcare operations, underscoring the importance of proactive governance.",
+      "source": "CIO"
+    },
+    {
+      "title": "AI invoice is a governance signal most CIOs are failing to read",
+      "link": "https://www.cio.com/article/4252236/the-ai-invoice-is-a-governance-signal-most-cios-are-failing-to-read.html",
+      "summary": "As AI transforms software development, the article highlights the shift in costs from coding to governance. It discusses how organizations must adapt their budgeting and oversight strategies to manage the complexities introduced by AI, particularly in sectors like healthcare where compliance and safety are paramount.",
+      "source": "CIO"
     }
   ]
 }
