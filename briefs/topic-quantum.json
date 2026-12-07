@@ -1,19 +1,55 @@
 {
-  "generatedAt": "2026-11-30T11:57:40.193Z",
+  "generatedAt": "2026-12-07T11:50:20.579Z",
   "topic": "quantum",
-  "weekOf": "2026-11-30",
-  "lead": "Recent advancements in quantum technology are reshaping the landscape of computing and cybersecurity, with significant investments and strategic considerations emerging in the sector.",
+  "weekOf": "2026-12-07",
+  "lead": "Quantum computing and post-quantum cryptography are gaining momentum as companies and governments prepare for a future where traditional encryption methods may no longer be secure.",
   "stories": [
     {
-      "title": "Nvidia and AMD back UK quantum startup Riverlane’s $140M round",
-      "link": "https://thenextweb.com/news/riverlane-series-d-140m",
-      "summary": "British quantum startup Riverlane has successfully raised $140 million in a Series D funding round, elevating its valuation to over $1.2 billion. The funding was led by Planet First Partners, with notable contributions from Nvidia, AMD Ventures, and Rigetti Computing. This investment highlights the growing interest and confidence in quantum computing technologies and their potential applications.",
+      "title": "Diraq wins £14M UK contract to build two quantum computers",
+      "link": "https://thenextweb.com/news/diraq-uk-quantum-proqure-14m",
+      "summary": "Diraq, a Sydney-based quantum computing company, has secured a £14 million contract from Innovate UK to develop and deploy two quantum computers in the UK. This initiative is part of the ProQure program and includes establishing a laboratory at the University of Cambridge’s Cavendish Laboratory, marking Diraq's first operational base in the UK.",
       "source": "The Next Web"
     },
     {
-      "title": "Rethinking resilience in a dynamic digital world",
-      "link": "https://www.cio.com/article/4252166/rethinking-resilience-in-a-dynamic-digital-world.html",
-      "summary": "As organizations adapt to evolving cyber threats, the role of quantum computing in cybersecurity is becoming increasingly critical. A recent PwC survey indicates that only 21% of organizations are implementing quantum-resistant security measures, exposing a significant gap in preparedness. This highlights the urgent need for businesses to integrate quantum considerations into their cybersecurity strategies.",
+      "title": "Chrome will stop trusting popular HTTPS certificates in March",
+      "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+      "summary": "Google is accelerating its transition to post-quantum HTTPS by announcing that Chrome will cease to trust certain widely-used HTTPS certificates starting in March. This move underscores the urgency for web security to adapt to the potential threats posed by quantum computing.",
+      "source": "Ars Technica"
+    },
+    {
+      "title": "The NSA's six steps to prepare for post-quantum cryptography",
+      "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+      "summary": "The NSA has outlined a six-step plan for organizations to prepare for post-quantum cryptography. This includes assessing current systems and transitioning to quantum-safe encryption to secure against future threats posed by quantum computing advancements.",
+      "source": "Ars Technica"
+    },
+    {
+      "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
+      "link": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
+      "summary": "Experts are urging tech professionals to prioritize the transition to post-quantum encryption in light of warnings from the NSA and major tech companies. The article emphasizes the need for readiness against potential vulnerabilities that could arise from quantum computing capabilities.",
+      "source": "Wired"
+    },
+    {
+      "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
+      "link": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+      "summary": "Tech giants, including OpenAI and Microsoft, are sounding alarms about the urgent need to shift to post-quantum encryption. They warn that the current encryption methods may soon be inadequate against the capabilities of advanced AI and quantum computing.",
+      "source": "Wired"
+    },
+    {
+      "title": "NSA says get off TLS 1.2 to start post-quantum migration",
+      "link": "https://www.itnews.com.au/news/nsa-says-get-off-tls-12-to-start-post-quantum-migration-630834?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+      "summary": "The NSA advises organizations to move away from TLS 1.2 as part of their post-quantum migration strategy, recommending the adoption of TLS 1.3 for improved security. This shift is crucial for mitigating risks associated with quantum computing threats.",
+      "source": "IT News"
+    },
+    {
+      "title": "Rise of the CAIO: Is the CIO facing an existential crisis in 2027?",
+      "link": "https://www.cio.com/article/4255794/rise-of-the-caio-is-the-cio-facing-an-existential-crisis-in-2027.html",
+      "summary": "As AI and quantum computing converge, the role of CIOs is evolving, with a new focus on AI-driven transformations. The article discusses the implications of rapid advancements in technology, including potential threats to established cryptographic methods.",
+      "source": "CIO"
+    },
+    {
+      "title": "The boardroom AI question has changed. Have you?",
+      "link": "https://www.cio.com/article/4255854/the-boardroom-ai-question-has-changed-have-you.html",
+      "summary": "The conversation around AI in boardrooms is shifting from curiosity to accountability, especially as quantum computing poses new challenges. Executives are now focused on ensuring that AI systems are reliable and can deliver measurable outcomes, including in the realm of security.",
       "source": "CIO"
     }
   ]
