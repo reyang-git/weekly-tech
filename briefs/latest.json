@@ -1,74 +1,68 @@
 {
-  "generatedAt": "2026-11-30T03:01:36.440Z",
-  "weekOf": "2026-11-30",
-  "lead": "This week in tech highlights significant developments in the Australian tech ecosystem, including startups facing challenges due to tax changes, innovative AI applications, and exciting product launches.",
+  "generatedAt": "2026-12-07T02:56:42.247Z",
+  "weekOf": "2026-12-07",
+  "lead": "This week highlights significant advancements in the Australian tech ecosystem, innovative AI applications, and startup funding.",
   "themes": [
-    "Startups and VC deals",
-    "Innovation and new product launches",
+    "startups and VC deals",
+    "innovation and new product launches",
     "AI and emerging technologies",
     "Australian tech ecosystem",
-    "Novel use cases and applications of technology"
+    "novel use cases and applications of technology"
   ],
   "stories": [
     {
-      "title": "Budget brain drain: 1 in 8 funded founders say they’re looking to move overseas after Labor’s tax changes",
-      "link": "https://www.startupdaily.net/topic/politics-news-analysis/budget-brain-drain-1-in-8-funded-founders-say-theyre-looking-to-move-overseas-after-labors-tax-changes/",
-      "summary": "A recent survey reveals that 6% of Australian founders plan to relocate overseas due to changes in the federal budget affecting taxation. This figure doubles among those with venture capital funding, highlighting a potential brain drain in the Australian startup ecosystem.",
+      "title": "Curtin picks 14 WA startups for its 2027 Accelerate program",
+      "link": "https://www.startupdaily.net/topic/accelerator/curtin-picks-14-wa-startups-for-its-2027-accelerate-program/",
+      "summary": "Curtin University has selected 14 innovative startups from Western Australia for its 2027 Accelerate program. These startups are tackling pressing issues such as cancer treatment, concussion management, food waste reduction, and mine safety. This initiative aims to nurture local talent and drive technological advancements in critical sectors.",
       "source": "Startup Daily"
     },
     {
-      "title": "Q&A: EY’s Colin McNeil on AI, global ambition and the next chapter of Australian entrepreneurship",
-      "link": "https://www.startupdaily.net/partner-content/eys-colin-mcneil-on-the-next-chapter-of-australian-entrepreneurship/",
-      "summary": "Colin McNeil from EY discusses the evolving landscape of Australian entrepreneurship, emphasizing the importance of a global mindset and the integration of AI in business strategies. He highlights how emerging technologies are reshaping opportunities for startups.",
+      "title": "Atlassian alumni raise $7.6m to run AI across office computers",
+      "link": "https://www.startupdaily.net/topic/funding/atlassian-alumni-raise-7-6m-to-run-ai-across-office-computers/",
+      "summary": "A group of former Atlassian employees has successfully raised $7.6 million to develop an AI solution that operates on office PCs rather than relying on cloud infrastructure. This approach aims to enhance data privacy and reduce costs associated with cloud services, showcasing a shift towards more localized AI applications.",
       "source": "Startup Daily"
     },
     {
-      "title": "Australian Retirement Trust pilots AI for call quality assurance checks",
-      "link": "https://www.itnews.com.au/news/australian-retirement-trust-pilots-ai-for-call-quality-assurance-checks-630524?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
-      "summary": "The Australian Retirement Trust is testing AI technology to enhance call quality assurance in its contact center operations. This pilot project aims to improve customer service and operational efficiency through advanced analytics.",
+      "title": "This open-source alternative could give NVIDIA's DLSS a run for its money",
+      "link": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/",
+      "summary": "An emerging open-source alternative to NVIDIA's DLSS technology is gaining attention for its potential to rival the industry standard in AI-powered upscaling and frame generation. This development could democratize access to advanced graphics technology, allowing more developers to implement high-quality visual enhancements in their games.",
+      "source": "Engadget"
+    },
+    {
+      "title": "How Google Maps uses AI to forecast traffic",
+      "link": "https://www.engadget.com/2334483/how-google-maps-uses-ai-for-traffic/",
+      "summary": "Google Maps leverages advanced AI algorithms to predict traffic conditions and suggest optimal routes in real-time. By analyzing vast amounts of data from various sources, the platform enhances user experience by providing timely updates and improving navigation efficiency.",
+      "source": "Engadget"
+    },
+    {
+      "title": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
+      "link": "https://www.itnews.com.au/news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-630916?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+      "summary": "Meta reported that its social media ban in Australia affected 1.5 million teen accounts within the first year. The initiative aims to promote safer online environments for young users and reflects growing concerns over social media's impact on mental health and privacy.",
       "source": "IT News"
     },
     {
-      "title": "VicRoads modernises its event streaming platform",
-      "link": "https://www.itnews.com.au/news/vicroads-modernises-its-event-streaming-platform-630561?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
-      "summary": "VicRoads has upgraded its event streaming platform as part of a broader initiative to modernize its systems. This move is expected to enhance service delivery and improve user experience for the public.",
-      "source": "IT News"
+      "title": "YouTube Cracks Down on AI-Generated Songs",
+      "link": "https://gizmodo.com/youtube-cracks-down-on-ai-generated-songs-2000849535",
+      "summary": "YouTube has announced a crackdown on AI-generated songs, stating that these creations will not receive royalties from paid subscribers. This move highlights the ongoing debate over intellectual property rights in the age of AI and the platform's efforts to regulate content monetization.",
+      "source": "Gizmodo"
     },
     {
-      "title": "Samsung Galaxy S27: Plus, Pro and Ultra? Here’s Everything We Know So Far",
-      "link": "https://www.cnet.com/tech/mobile/samsung-galaxy-s27-plus-pro-and-ultra-heres-everything-we-know-so-far/",
-      "summary": "The upcoming Samsung Galaxy S27 series is generating buzz with anticipated features and specifications. Rumors suggest significant upgrades in camera technology and processing power, aiming to set new standards in the smartphone market.",
-      "source": "CNET"
+      "title": "10 of the coolest Meta Quest apps that could change how you use the headset",
+      "link": "https://www.engadget.com/2330846/coolest-meta-quest-apps-change-how-use-headset/",
+      "summary": "The Meta Quest headset is not just for gaming; it offers a range of innovative applications that can transform user experiences. From immersive workouts to virtual travel, these apps showcase the versatility of VR technology in everyday life.",
+      "source": "Engadget"
     },
     {
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "summary": "Nvidia's CEO Jensen Huang is set to testify in front of Congress regarding the company's operations and its ties to international affairs. This testimony could have implications for the future of AI regulation and technology exports.",
-      "source": "The Verge"
+      "title": "Google Pixel Tag vs. Galaxy SmartTag: How are these smart trackers different?",
+      "link": "https://www.engadget.com/2334722/google-pixel-tag-vs-galaxy-smarttag-differences/",
+      "summary": "A comparative analysis of Google's Pixel Tag and Samsung's Galaxy SmartTag reveals key differences in design, battery life, and functionality. This guide helps consumers make informed decisions on which smart tracker best suits their needs.",
+      "source": "Engadget"
     },
     {
-      "title": "Amazon Cyber Monday deals are live: Save on Echo devices, Fire TVs, Kindles, and more",
-      "link": "https://mashable.com/tech/cyber-monday-best-amazon-deals-2026",
-      "summary": "Amazon has launched its Cyber Monday deals, offering significant discounts on a range of products including Echo devices, Fire TVs, and Kindles. The sales are expected to attract a large number of consumers looking for holiday bargains.",
-      "source": "Mashable"
-    },
-    {
-      "title": "Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
-      "link": "https://www.wired.com/story/cyber-monday-apple-deals-11-29-2026/",
-      "summary": "Apple is offering substantial discounts on popular products like AirPods, iPads, and MacBooks for Cyber Monday. These deals are part of a broader trend of significant holiday discounts across the tech industry.",
-      "source": "Wired"
-    },
-    {
-      "title": "The best Cyber Monday SSD, microSD, and flash drive deals let you reup on memory",
-      "link": "https://mashable.com/tech/cyber-monday-best-ssd-deals-2026",
-      "summary": "This Cyber Monday, consumers can find excellent deals on SSDs, microSD cards, and flash drives, addressing the ongoing demand for storage solutions in an increasingly digital world.",
-      "source": "Mashable"
-    },
-    {
-      "title": "The best free Cyber Monday deals: How to get Kindle+, Audible, Apple Music, gift cards, and more at zero cost",
-      "link": "https://mashable.com/tech/cyber-monday-best-free-deals-2026",
-      "summary": "Shoppers can take advantage of several free offers this Cyber Monday, including memberships for Kindle+, Audible, and Apple Music. These deals provide an opportunity for consumers to explore new services without financial commitment.",
-      "source": "Mashable"
+      "title": "4 under-the-radar Samsung Galaxy Watch features you might want to try",
+      "link": "https://www.engadget.com/2334657/under-the-radar-samsung-galaxy-watch-features-you-should-be-using/",
+      "summary": "Samsung Galaxy Watches come packed with features that often go unnoticed. This article highlights four lesser-known functionalities that can enhance user experience and make the most of the smartwatch's capabilities.",
+      "source": "Engadget"
     }
   ]
 }
