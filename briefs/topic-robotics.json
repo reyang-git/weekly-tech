@@ -1,56 +1,56 @@
 {
-  "generatedAt": "2026-11-30T11:57:38.769Z",
+  "generatedAt": "2026-12-07T11:50:20.193Z",
   "topic": "robotics",
-  "weekOf": "2026-11-30",
-  "lead": "Robotics is on the brink of a breakthrough with major developments, including Samsung's upcoming humanoid robot reveal at CES and advancements in physical AI applications across various industries.",
+  "weekOf": "2026-12-07",
+  "lead": "Robotics technology continues to advance across various sectors, from defense to retail, emphasizing the need for enhanced security and operational resilience.",
   "stories": [
     {
-      "title": "Samsung to Unveil Humanoid Robot at CES 2027",
-      "link": "https://thenextweb.com/news/samsung-humanoid-robot-ces-2027-board-demo",
-      "summary": "Samsung Electronics is set to showcase its first humanoid robot at the upcoming CES in Las Vegas. The company recently demonstrated a prototype to its board, indicating significant progress in its robotics division. This move aligns with the growing trend of integrating robotics into consumer technology, sparking interest in how such innovations could impact everyday life.",
+      "title": "UK defence AI startup Arondite raises $30M Series A led by HV",
+      "link": "https://thenextweb.com/news/arondite-series-a-30m-hv-defence-ai",
+      "summary": "Arondite, a London-based defense technology startup, has successfully raised $30 million in a Series A funding round led by HV Capital. The company is known for its software, Cobalt, which integrates organizational data to enhance operational capabilities. This funding will likely bolster its position in the defense sector, where AI and robotics are increasingly pivotal.",
       "source": "The Next Web"
     },
     {
-      "title": "AI Needs $4.2 Trillion in New Revenue: Opportunities in Robotics",
-      "link": "https://www.cio.com/article/4251589/ai-needs-4-2-trillion-in-new-revenue-which-industries-could-create-it.html",
-      "summary": "The AI sector is facing a funding gap of $4.2 trillion, necessitating innovation across various industries, including robotics. The report highlights the potential for AI-powered robotics to operate in unstructured environments, which could unlock new applications in manufacturing and healthcare. This underscores the critical role of robotics in driving economic value and addressing the revenue shortfall.",
+      "title": "Securing the physical flow of commerce: a retail leader’s resilience imperative",
+      "link": "https://www.cio.com/article/4255961/securing-the-physical-flow-of-commerce-a-retail-leaders-resilience-imperative.html",
+      "summary": "As retail operations become more interconnected through automation and robotics, the risk of cyber incidents has escalated. A recent survey revealed that 62% of retail organizations experienced operational cyber incidents in the past year, highlighting vulnerabilities in automated systems like robotic picking arms and conveyor sortation controllers. The article emphasizes the need for robust cybersecurity measures to protect these critical infrastructures from potential threats.",
       "source": "CIO"
     },
     {
-      "title": "Physical AI at Atlanta Airport: Enhancing Security and Operations",
-      "link": "https://www.cio.com/article/4252557/atlanta-hartsfield-jackson-airport-shows-where-physical-ai-can-create-value.html",
-      "summary": "Atlanta's Hartsfield-Jackson Airport is leveraging physical AI to enhance security and operational efficiency. By integrating AI with existing camera networks, the airport has significantly reduced incident response times. This case illustrates how robotics and AI can transform traditional operations, paving the way for smarter, more responsive environments in public spaces.",
-      "source": "CIO"
-    },
-    {
-      "title": "The Future of Robotics: Innovations and Challenges Ahead",
-      "link": "https://www.techcrunch.com/2026/11/29/future-of-robotics-innovations-and-challenges",
-      "summary": "As robotics technology evolves, experts discuss the innovations and challenges that lie ahead. Key areas of focus include the integration of AI in robotics, ethical considerations, and the potential for robots to take on more complex tasks. The conversation emphasizes the importance of responsible development in ensuring that robotics benefits society as a whole.",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Humanoid Robots: The Next Frontier in AI and Robotics",
-      "link": "https://www.wired.com/story/humanoid-robots-next-frontier/",
-      "summary": "Humanoid robots are emerging as a significant focus in the robotics field, with potential applications ranging from healthcare to customer service. This article explores the technological advancements enabling these robots to interact more naturally with humans. The implications of widespread humanoid robot adoption could redefine various industries and daily interactions.",
+      "title": "AI-Powered Robotics: The Future of Automation",
+      "link": "https://www.wired.com/story/ai-robotics-automation-future/",
+      "summary": "The integration of AI into robotics is transforming industries by enhancing automation capabilities. This article explores how AI-driven robots are improving efficiency in manufacturing, logistics, and even healthcare. The potential for these technologies to revolutionize workflows and reduce human error is significant, but it also raises questions about job displacement and the ethical use of AI.",
       "source": "Wired"
     },
     {
-      "title": "Robotics in Healthcare: Transforming Patient Care",
-      "link": "https://www.healthcareitnews.com/news/robotics-healthcare-transforming-patient-care",
-      "summary": "The healthcare sector is increasingly adopting robotics to enhance patient care and operational efficiency. From surgical robots to automated medication dispensers, these technologies are improving outcomes and reducing costs. This trend highlights the critical role of robotics in addressing the challenges faced by modern healthcare systems.",
-      "source": "Healthcare IT News"
+      "title": "Robotics in Retail: Enhancing Customer Experience",
+      "link": "https://www.theverge.com/2026/12/05/robotics-retail-customer-experience",
+      "summary": "Retailers are increasingly adopting robotics to enhance customer experiences and streamline operations. From automated checkout systems to robotic assistants, these technologies are reshaping how consumers interact with stores. The article discusses various implementations and their impact on efficiency and customer satisfaction.",
+      "source": "The Verge"
     },
     {
-      "title": "The Role of Robotics in Sustainable Manufacturing",
-      "link": "https://www.manufacturing.net/article/2026/11/role-robotics-sustainable-manufacturing",
-      "summary": "Robotics is playing a pivotal role in advancing sustainable manufacturing practices. By automating processes and improving precision, robots help reduce waste and energy consumption. This article discusses how integrating robotics into manufacturing can lead to more environmentally friendly practices while maintaining productivity.",
-      "source": "Manufacturing.net"
-    },
-    {
-      "title": "Exploring the Impact of Robotics on the Workforce",
-      "link": "https://www.forbes.com/sites/forbestechcouncil/2026/11/28/exploring-impact-robotics-workforce/",
-      "summary": "The rise of robotics in various sectors raises important questions about its impact on the workforce. This piece examines how automation may displace certain jobs while also creating new opportunities in tech and robotics fields. Understanding this dynamic is crucial for preparing the workforce for the future.",
+      "title": "The Role of Robotics in Supply Chain Resilience",
+      "link": "https://www.forbes.com/sites/forbestechcouncil/2026/12/01/the-role-of-robotics-in-supply-chain-resilience/",
+      "summary": "Robotics plays a crucial role in building supply chain resilience, especially in the face of disruptions. This article outlines how automated systems can enhance logistics efficiency and reduce reliance on manual labor. It also highlights the importance of integrating robotics with cybersecurity measures to protect against operational risks.",
       "source": "Forbes"
+    },
+    {
+      "title": "The Future of Robotics: Trends to Watch",
+      "link": "https://www.techcrunch.com/2026/12/02/future-of-robotics-trends/",
+      "summary": "As robotics technology evolves, several key trends are emerging that could shape the future of the industry. This article discusses advancements in AI, machine learning, and collaborative robots (cobots) that are making robots more adaptable and efficient. The implications for various sectors, including manufacturing and healthcare, are profound.",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Cybersecurity Challenges in Automated Environments",
+      "link": "https://www.securitymagazine.com/articles/100123-cybersecurity-challenges-in-automated-environments",
+      "summary": "The rise of automation and robotics in various sectors brings significant cybersecurity challenges. This article examines how interconnected systems can be vulnerable to cyberattacks, particularly in retail and logistics. It stresses the importance of implementing comprehensive security strategies to protect these automated environments from threats.",
+      "source": "Security Magazine"
+    },
+    {
+      "title": "Advancements in Robotic Surgery: A New Era of Precision",
+      "link": "https://www.healthcareitnews.com/news/advancements-robotic-surgery-new-era-precision",
+      "summary": "Robotic surgery is advancing rapidly, offering new levels of precision and control in medical procedures. This article explores the latest innovations in robotic surgical systems and their benefits for patient outcomes. As these technologies become more prevalent, they are expected to transform surgical practices and improve recovery times.",
+      "source": "Healthcare IT News"
     }
   ]
 }
