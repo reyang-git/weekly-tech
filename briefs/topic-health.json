@@ -1,56 +1,56 @@
 {
-  "generatedAt": "2026-11-30T11:57:42.448Z",
+  "generatedAt": "2026-12-07T11:50:20.093Z",
   "topic": "health",
-  "weekOf": "2026-11-30",
-  "lead": "Explore the latest advancements and challenges in health technology, including cybersecurity in healthcare, fitness tracking innovations, and emerging health-focused devices.",
+  "weekOf": "2026-12-07",
+  "lead": "Exploring the intersection of technology and health, this brief highlights key developments in health tech, data security, and the implications of AI in healthcare.",
   "stories": [
     {
-      "title": "7 Pro Tips to Get More Out of the Google Health App",
-      "link": "https://www.wired.com/story/7-pro-tips-to-get-more-out-of-the-google-health-app/",
-      "summary": "Google has transitioned from its previous fitness tracking software to the Google Health app, which offers a more integrated approach to health monitoring. This article provides seven tips to maximize the app's capabilities, helping users better track their fitness and health metrics. The guide emphasizes utilizing the app's features to enhance personal health management.",
-      "source": "Wired"
+      "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
+      "link": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
+      "summary": "Health experts are raising alarms about children's smartwatches that include calorie counting features, fearing they may encourage unhealthy behaviors and lead to eating disorders. Devices marketed to children should prioritize their mental well-being rather than tracking calories, as this could promote obsessive behavior around food and body image.",
+      "source": "The Guardian Australia"
     },
     {
-      "title": "The patient safety divide: When cyber threats become clinical hazards",
-      "link": "https://www.cio.com/article/4253385/the-patient-safety-divide-when-cyber-threats-become-clinical-hazards.html",
-      "summary": "As healthcare systems become increasingly interconnected, the risks associated with cybersecurity breaches extend beyond data theft to include potential threats to patient safety. This article discusses the urgent need for healthcare organizations to bridge the gap between IT security and operational resilience to protect against cyber threats that can disrupt clinical care.",
-      "source": "CIO"
+      "title": "Monash IVF says hackers used social engineering to copy patient data",
+      "link": "https://www.itnews.com.au/news/monash-ivf-says-hackers-used-social-engineering-to-copy-patient-data-630868?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+      "summary": "Monash IVF has reported a significant data breach where hackers employed social engineering tactics to access sensitive patient information, including health records and bank details. This incident underscores the vulnerabilities in healthcare data security and the critical need for robust protective measures against such attacks.",
+      "source": "IT News"
     },
     {
-      "title": "Lead azide detonation sends clouds over Iowa as questions of health risks swirl",
-      "link": "https://arstechnica.com/health/2026/11/army-detonates-tons-of-lead-azide-as-local-residents-brace-for-toxic-plume/",
-      "summary": "Following the detonation of lead azide by the army in Iowa, concerns have arisen regarding potential health risks from the resulting toxic plume. The incident has prompted discussions about environmental safety and the health implications for local residents, highlighting the need for stringent safety protocols in hazardous materials handling.",
-      "source": "Ars Technica"
+      "title": "‘Deeply sorry’: Monash IVF hackers took sensitive health and bank details",
+      "link": "https://www.smh.com.au/technology/deeply-sorry-monash-ivf-hackers-took-sensitive-health-and-bank-details-20261204-p61jt4.html?ref=rss&utm_medium=rss&utm_source=rss_technology",
+      "summary": "Following a data breach, Monash IVF has expressed deep regret over the theft of sensitive health and financial information from patients. The incident highlights the ongoing challenges healthcare organizations face in safeguarding personal data and the potential consequences of inadequate cybersecurity.",
+      "source": "Sydney Morning Herald"
     },
     {
-      "title": "Garmin Forerunner 265 Is $150 Off in This Early Cyber Monday Sale",
-      "link": "https://lifehacker.com/tech/garmin-forerunner-265-early-cyber-monday-2026?utm_medium=RSS",
-      "summary": "The Garmin Forerunner 265, a popular fitness watch, is currently on sale, offering significant savings for those looking to enhance their health tracking capabilities. This device is known for its advanced features that support runners and fitness enthusiasts, making it a valuable tool for anyone serious about their health and fitness goals.",
+      "title": "St Vincent's Hospital Melbourne and Grampians Health sign Epic for shared EMR",
+      "link": "https://www.itnews.com.au/news/st-vincents-hospital-melbourne-and-grampians-health-sign-epic-for-shared-emr-630813?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+      "summary": "St Vincent's Hospital Melbourne and Grampians Health have partnered to implement Epic's electronic medical records (EMR) system, aiming to enhance patient care through shared data access. This collaboration represents a significant step towards integrated healthcare delivery, leveraging technology to improve health outcomes.",
+      "source": "IT News"
+    },
+    {
+      "title": "Seven Things That Surprised Me About Apple's New Health App",
+      "link": "https://lifehacker.com/health/things-that-surprised-me-about-apples-new-health-app?utm_medium=RSS",
+      "summary": "Apple's new Health app introduces innovative features aimed at enhancing user engagement with personal health data. The app's Longevity tab, among other functionalities, promises to provide users with insights and tools to better manage their health, reflecting the growing trend of personalized health technology.",
       "source": "Lifehacker"
     },
     {
-      "title": "5 new Apple Health features you should try in iOS 27.3 – if your phone qualifies",
-      "link": "https://www.zdnet.com/health/apple-health-ios-27-3-ai-features-compatible-iphones/",
-      "summary": "Apple's latest iOS update introduces new features to the Health app that enhance user experience and health tracking. The article outlines these features, which include advanced metrics and AI-driven insights, encouraging users to explore the full potential of their health data. Compatibility with specific iPhone models is also discussed.",
-      "source": "ZDNet"
-    },
-    {
-      "title": "AI needs $4.2 trillion in new revenue. Which industries could create it?",
-      "link": "https://www.cio.com/article/4251589/ai-needs-4-2-trillion-in-new-revenue-which-industries-could-create-it.html",
-      "summary": "The article examines how various industries, particularly healthcare, could generate new revenue streams to support the burgeoning AI market. It highlights the potential for AI to revolutionize healthcare through innovations like AI-driven drug discovery and personalized medicine, emphasizing the economic implications of these advancements.",
+      "title": "AI development life cycle: how to move from pilots to real value",
+      "link": "https://www.cio.com/article/4254639/ai-development-life-cycle-how-to-move-from-pilots-to-real-value.html",
+      "summary": "AI is transforming software development, particularly in healthcare, where it can enhance efficiency and patient outcomes. Organizations are encouraged to integrate AI throughout their development processes to realize significant productivity gains and improve service delivery in healthcare settings.",
       "source": "CIO"
     },
     {
-      "title": "Your AI incident clock is already running. The US-China channel hasn’t said what starts it",
-      "link": "https://www.cio.com/article/4252273/your-ai-incident-clock-is-already-running-the-us-china-channel-hasnt-said-what-starts-it.html",
-      "summary": "This article discusses the regulatory landscape surrounding AI incidents, particularly in healthcare, where timely reporting is crucial for patient safety. It outlines the responsibilities of companies in managing AI risks and the implications of regulatory frameworks on healthcare operations, underscoring the importance of proactive governance.",
+      "title": "AWS European Sovereign Cloud: Architecture, Assurance, and Compliance",
+      "link": "https://www.cio.com/article/4253219/aws-european-sovereign-cloud-architecture-assurance-and-compliance.html",
+      "summary": "AWS has launched its European Sovereign Cloud, designed to meet stringent data residency and compliance requirements crucial for healthcare organizations. This initiative aims to provide a secure and compliant cloud infrastructure that supports the sensitive nature of health data while fostering innovation.",
       "source": "CIO"
     },
     {
-      "title": "AI invoice is a governance signal most CIOs are failing to read",
-      "link": "https://www.cio.com/article/4252236/the-ai-invoice-is-a-governance-signal-most-cios-are-failing-to-read.html",
-      "summary": "As AI transforms software development, the article highlights the shift in costs from coding to governance. It discusses how organizations must adapt their budgeting and oversight strategies to manage the complexities introduced by AI, particularly in sectors like healthcare where compliance and safety are paramount.",
-      "source": "CIO"
+      "title": "Hungryroot Coupon Codes: 30% Off This December 2026",
+      "link": "https://www.wired.com/story/hungryroot-promo-code/",
+      "summary": "Hungryroot is offering discounts on healthy grocery deliveries, promoting convenient access to nutritious food options. This aligns with the growing trend of technology-driven solutions aimed at improving dietary habits and overall health.",
+      "source": "Wired"
     }
   ]
 }
