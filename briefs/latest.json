@@ -1,68 +1,74 @@
 {
-  "generatedAt": "2026-12-07T02:56:42.247Z",
-  "weekOf": "2026-12-07",
-  "lead": "This week highlights significant advancements in the Australian tech ecosystem, innovative AI applications, and startup funding.",
+  "generatedAt": "2026-12-14T09:45:44.390Z",
+  "weekOf": "2026-12-14",
+  "lead": "This week in tech highlights significant developments in AI governance, cyber security incidents, and innovative tech launches across the globe.",
   "themes": [
-    "startups and VC deals",
-    "innovation and new product launches",
-    "AI and emerging technologies",
-    "Australian tech ecosystem",
-    "novel use cases and applications of technology"
+    "AI and Emerging Technologies",
+    "Cybersecurity",
+    "Innovation and New Product Launches",
+    "Australian Tech Ecosystem",
+    "Startups and VC Deals"
   ],
   "stories": [
     {
-      "title": "Curtin picks 14 WA startups for its 2027 Accelerate program",
-      "link": "https://www.startupdaily.net/topic/accelerator/curtin-picks-14-wa-startups-for-its-2027-accelerate-program/",
-      "summary": "Curtin University has selected 14 innovative startups from Western Australia for its 2027 Accelerate program. These startups are tackling pressing issues such as cancer treatment, concussion management, food waste reduction, and mine safety. This initiative aims to nurture local talent and drive technological advancements in critical sectors.",
-      "source": "Startup Daily"
+      "title": "South Korea’s free ‘AI for All’ service launches Tuesday to rival ChatGPT",
+      "link": "https://thenextweb.com/news/south-korea-ai-for-all-free-service-launch",
+      "summary": "South Korea is set to launch a government-backed AI service called 'AI for All', aimed at providing a local alternative to popular foreign products like OpenAI's ChatGPT. The initiative, backed by telecom firms, is designed to enhance AI accessibility for citizens and businesses alike, marking a significant step in the country's digital innovation strategy.",
+      "source": "The Next Web"
     },
     {
-      "title": "Atlassian alumni raise $7.6m to run AI across office computers",
-      "link": "https://www.startupdaily.net/topic/funding/atlassian-alumni-raise-7-6m-to-run-ai-across-office-computers/",
-      "summary": "A group of former Atlassian employees has successfully raised $7.6 million to develop an AI solution that operates on office PCs rather than relying on cloud infrastructure. This approach aims to enhance data privacy and reduce costs associated with cloud services, showcasing a shift towards more localized AI applications.",
-      "source": "Startup Daily"
+      "title": "Australian PM asks AI companies to help fight AI-driven cyberattacks",
+      "link": "https://thenextweb.com/news/albanese-ai-chiefs-human-control-australia-cyberattacks",
+      "summary": "During a meeting at the G20 summit, Australian Prime Minister Anthony Albanese urged AI leaders from OpenAI, Anthropic, and Google to ensure that human oversight remains integral to AI development. This call comes in response to a surge in cyberattacks targeting Australian companies, emphasizing the need for responsible AI deployment.",
+      "source": "The Next Web"
     },
     {
-      "title": "This open-source alternative could give NVIDIA's DLSS a run for its money",
-      "link": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/",
-      "summary": "An emerging open-source alternative to NVIDIA's DLSS technology is gaining attention for its potential to rival the industry standard in AI-powered upscaling and frame generation. This development could democratize access to advanced graphics technology, allowing more developers to implement high-quality visual enhancements in their games.",
-      "source": "Engadget"
+      "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+      "link": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+      "summary": "The UK government has publicly attributed a significant cyberattack on its energy infrastructure to Russia's FSB, marking a pivotal moment in international cyber relations. In retaliation, the UK plans to impose sanctions on the FSB unit involved, highlighting the ongoing geopolitical tensions surrounding cyber warfare.",
+      "source": "The Guardian"
     },
     {
-      "title": "How Google Maps uses AI to forecast traffic",
-      "link": "https://www.engadget.com/2334483/how-google-maps-uses-ai-for-traffic/",
-      "summary": "Google Maps leverages advanced AI algorithms to predict traffic conditions and suggest optimal routes in real-time. By analyzing vast amounts of data from various sources, the platform enhances user experience by providing timely updates and improving navigation efficiency.",
-      "source": "Engadget"
+      "title": "Dario Amodei tells 60 Minutes ‘we don’t know how’ AI models work",
+      "link": "https://thenextweb.com/news/dario-amodei-60-minutes-dont-know-how-ai-speed-limit",
+      "summary": "In a revealing interview, Anthropic's CEO Dario Amodei discussed the complexities of AI model functionality, advocating for a legal speed limit on AI development. He emphasized the need for a cautious approach to AI advancements, suggesting that if safety cannot be assured, the development of new models should be reconsidered.",
+      "source": "The Next Web"
     },
     {
-      "title": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
-      "link": "https://www.itnews.com.au/news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-630916?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
-      "summary": "Meta reported that its social media ban in Australia affected 1.5 million teen accounts within the first year. The initiative aims to promote safer online environments for young users and reflects growing concerns over social media's impact on mental health and privacy.",
-      "source": "IT News"
+      "title": "Black Box wins $500M US data centre order, its largest ever",
+      "link": "https://thenextweb.com/news/black-box-500m-us-data-centre",
+      "summary": "Indian digital infrastructure firm Black Box has secured a monumental $500 million contract for a data center project in the US, marking its largest deal to date. This contract underscores the growing demand for data infrastructure as cloud computing and AI technologies continue to expand.",
+      "source": "The Next Web"
     },
     {
-      "title": "YouTube Cracks Down on AI-Generated Songs",
-      "link": "https://gizmodo.com/youtube-cracks-down-on-ai-generated-songs-2000849535",
-      "summary": "YouTube has announced a crackdown on AI-generated songs, stating that these creations will not receive royalties from paid subscribers. This move highlights the ongoing debate over intellectual property rights in the age of AI and the platform's efforts to regulate content monetization.",
-      "source": "Gizmodo"
+      "title": "Atlas Copco pulls internet-facing apps offline amid ongoing cyberattack",
+      "link": "https://thenextweb.com/news/atlas-copco-cyberattack-apps-offline",
+      "summary": "Swedish industrial giant Atlas Copco has temporarily taken its internet-facing applications offline in response to a cyberattack. The company is actively working on remediation efforts to secure its systems, reflecting the increasing vulnerability of industrial sectors to cyber threats.",
+      "source": "The Next Web"
     },
     {
-      "title": "10 of the coolest Meta Quest apps that could change how you use the headset",
-      "link": "https://www.engadget.com/2330846/coolest-meta-quest-apps-change-how-use-headset/",
-      "summary": "The Meta Quest headset is not just for gaming; it offers a range of innovative applications that can transform user experiences. From immersive workouts to virtual travel, these apps showcase the versatility of VR technology in everyday life.",
-      "source": "Engadget"
+      "title": "Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world",
+      "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+      "summary": "A widespread outage affected Meta's platforms, including Instagram, Facebook, and WhatsApp, causing significant disruptions for users globally. The incident highlights the challenges of maintaining robust infrastructure for major social media platforms amidst increasing user demands.",
+      "source": "The Guardian"
     },
     {
-      "title": "Google Pixel Tag vs. Galaxy SmartTag: How are these smart trackers different?",
-      "link": "https://www.engadget.com/2334722/google-pixel-tag-vs-galaxy-smarttag-differences/",
-      "summary": "A comparative analysis of Google's Pixel Tag and Samsung's Galaxy SmartTag reveals key differences in design, battery life, and functionality. This guide helps consumers make informed decisions on which smart tracker best suits their needs.",
-      "source": "Engadget"
+      "title": "planqc leads £14M UK project to build a 1,000-qubit quantum testbed",
+      "link": "https://thenextweb.com/news/planqc-beaqcon-14m-proqure-quantum-cambridge",
+      "summary": "German quantum computing company planqc is spearheading a £14 million project to develop a 1,000-qubit quantum testbed in Cambridge. This initiative, funded by the UK government, aims to advance quantum technology and enhance the UK's position in the global quantum race.",
+      "source": "The Next Web"
     },
     {
-      "title": "4 under-the-radar Samsung Galaxy Watch features you might want to try",
-      "link": "https://www.engadget.com/2334657/under-the-radar-samsung-galaxy-watch-features-you-should-be-using/",
-      "summary": "Samsung Galaxy Watches come packed with features that often go unnoticed. This article highlights four lesser-known functionalities that can enhance user experience and make the most of the smartwatch's capabilities.",
-      "source": "Engadget"
+      "title": "Woolworths suffers $180m hit after cyber-attack as Australia Post stolen customer data offered for sale online",
+      "link": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
+      "summary": "Woolworths, Australia's largest supermarket chain, has reported a staggering $180 million loss following a cyber-attack that crippled its online shopping services. The incident underscores the escalating threat of cybercrime to major retailers and the broader implications for consumer data security.",
+      "source": "The Guardian Australia"
+    },
+    {
+      "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
+      "link": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+      "summary": "As the G20 summit convenes, world leaders are pressing AI companies to take responsibility for the cyber threats exacerbated by advanced AI technologies. The meeting highlights the urgent need for collaborative solutions to mitigate the risks posed by AI-driven cyberattacks.",
+      "source": "The Guardian Australia"
     }
   ]
 }
