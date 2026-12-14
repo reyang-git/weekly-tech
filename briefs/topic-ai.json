@@ -1,56 +1,56 @@
 {
-  "generatedAt": "2026-12-07T11:50:22.457Z",
+  "generatedAt": "2026-12-14T17:45:07.656Z",
   "topic": "AI",
-  "weekOf": "2026-12-07",
-  "lead": "AI is rapidly transforming industries, but challenges in security, governance, and ethical considerations remain paramount.",
+  "weekOf": "2026-12-14",
+  "lead": "AI continues to shape industries and everyday life, with major players like Apple and Google redefining their strategies and new challenges emerging around ethical use and infrastructure.",
   "stories": [
     {
-      "title": "Clover Security finds frontier AI models miss nearly 4 in 10 security flaws",
-      "link": "https://thenextweb.com/news/clover-security-frontier-ai-models-security-flaws-cost",
-      "summary": "As businesses increasingly turn to AI for software development, a study by Clover Security highlights that advanced AI models may still overlook significant security flaws, missing nearly 40% of vulnerabilities. This raises questions about the reliability of AI in critical security applications and emphasizes the need for better data input and oversight in AI systems.",
+      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "summary": "In a recent interview, Apple CEO John Ternus emphasized the company's active engagement with AI, stating that he utilizes AI tools daily, beyond just Siri. He defended Apple's cautious approach to AI, highlighting the importance of meaningful technology rather than rushing to release features. Ternus aims for Apple's devices to excel with AI tools, even those developed by competitors.",
+      "source": "The Verge"
+    },
+    {
+      "title": "Over 280 cryptographers ask Anthropic and OpenAI to lift AI research limits",
+      "link": "https://thenextweb.com/news/cryptographers-anthropic-openai-open-letter-research-limits",
+      "summary": "In a significant move, over 280 cryptographers have urged Anthropic and OpenAI to remove restrictions on AI research related to encryption. This open letter, signed by notable figures in the cryptography field, advocates for more freedom in using AI to explore and advance encryption techniques, reflecting a growing concern over the limitations placed on AI research.",
       "source": "The Next Web"
     },
     {
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "summary": "Jakub Pachocki, OpenAI's chief scientist, expresses growing concerns about the unchecked development of AI technologies. He warns that an arms race in AI could lead to dangerous outcomes if not properly regulated, suggesting the need for clear boundaries and governance to ensure ethical advancements.",
-      "source": "MIT Technology Review"
-    },
-    {
-      "title": "We need security for the AI era that accounts for human error",
-      "link": "https://www.cio.com/article/4256966/we-need-security-for-the-ai-era-that-accounts-for-human-error.html",
-      "summary": "The integration of AI into workflows presents new security challenges, particularly regarding human error. A recent survey indicates that a significant percentage of security breaches originate from human actions, underscoring the importance of combining AI efficiency with human oversight to enhance security measures.",
+      "title": "Your AI pilot works. Is your infrastructure ready for production?",
+      "link": "https://www.cio.com/article/4260515/your-ai-pilot-works-is-your-infrastructure-ready-for-production.html",
+      "summary": "Despite significant investments in AI, many enterprises struggle to transition from pilot projects to scalable solutions. Research indicates that a majority of AI proof-of-concept projects fail to reach production due to infrastructure and expertise limitations. Companies are increasingly looking to manage their own AI capabilities to gain control over costs and data privacy.",
       "source": "CIO"
     },
     {
-      "title": "Alibaba Cloud will build a full-stack AI system for Emaar Properties",
-      "link": "https://thenextweb.com/news/alibaba-cloud-emaar-full-stack-ai-feifei-li",
-      "summary": "Alibaba Cloud has announced plans to develop a comprehensive AI and cloud system for Emaar Properties. This initiative aims to enhance operational efficiency through AI agents, showcasing the growing trend of integrating AI into everyday business processes.",
-      "source": "The Next Web"
-    },
-    {
-      "title": "The Potential Case—Sorry, Cases—Against Jensen Huang",
-      "link": "https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/",
-      "summary": "Nvidia CEO Jensen Huang faces significant legal scrutiny following revelations from his congressional testimony. The implications of these legal challenges could impact the company's future, particularly as it navigates the complex landscape of AI technology and its responsibilities.",
-      "source": "Wired"
-    },
-    {
-      "title": "Arondite raises $30M Series A for AI in defense",
-      "link": "https://thenextweb.com/news/arondite-series-a-30m-hv-defence-ai",
-      "summary": "UK defense AI startup Arondite has secured $30 million in Series A funding to enhance its software capabilities. The company aims to leverage AI to improve operational efficiency in defense, highlighting the increasing investment in AI technologies within the defense sector.",
-      "source": "The Next Web"
-    },
-    {
-      "title": "Meta says it removed 1.5 million Australian teen accounts in a year",
-      "link": "https://thenextweb.com/news/australia-social-media-ban-meta-1-5-million-accounts",
-      "summary": "Meta's actions to remove over 1.5 million accounts belonging to under-16s in Australia demonstrate the company's commitment to enforcing age restrictions through AI. This proactive approach reflects the broader trend of using AI for compliance and user safety in social media platforms.",
-      "source": "The Next Web"
-    },
-    {
-      "title": "YouTube is demonetizing AI music",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "summary": "YouTube has announced that it will no longer monetize fully AI-generated music, a move that aligns with actions taken by other streaming services. This decision raises important questions about the future of AI in creative industries and the monetization of AI-generated content.",
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "summary": "Google's Gemini AI is undergoing a transformation to enhance its functionality and user experience, aiming to compete with AI agents like Meta's Muse. The revamped Gemini will feature a new 'Agent' tab, designed to provide users with proactive assistance, marking Google's effort to catch up in the rapidly evolving AI landscape.",
       "source": "The Verge"
+    },
+    {
+      "title": "Anthropic says Claude has settled the invariant subspace problem",
+      "link": "https://thenextweb.com/news/invariant-subspace-problem-anthropic-claude-counterexample",
+      "summary": "Anthropic's AI model, Claude, has reportedly solved a longstanding mathematical question known as the invariant subspace problem. This achievement showcases the potential of AI in tackling complex problems in mathematics, further establishing the capabilities of AI in research and theoretical advancements.",
+      "source": "The Next Web"
+    },
+    {
+      "title": "Merriam-Webster’s 2026 Word of the Year Reminds Us That We Still Have Control in the Age of AI",
+      "link": "https://www.cnet.com/tech/services-and-software/merriam-websters-2026-word-of-the-year-agency-ai-human/",
+      "summary": "Merriam-Webster has chosen 'agency' as its word of the year, reflecting societal concerns about autonomy in the age of AI. The choice emphasizes the importance of human agency and the ability to exert control over one's actions amidst the rise of AI technologies that can influence behavior and decision-making.",
+      "source": "CNET"
+    },
+    {
+      "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
+      "link": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+      "summary": "As world leaders gather for the G20 summit, there is a strong call for AI companies to address the increasing threat of cyber-attacks enhanced by AI technologies. The meeting highlights the urgent need for collaboration between governments and tech giants to mitigate risks associated with AI-driven cyber threats.",
+      "source": "The Guardian"
+    },
+    {
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "link": "https://arstechnica.com/tech-policy/2026/12/14/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "summary": "A disturbing trend has emerged where AI companies are acquiring data from bankrupt firms, raising ethical concerns about the treatment of employee data. The article discusses the implications of such practices and calls for regulatory measures to protect sensitive information in the wake of corporate failures.",
+      "source": "Ars Technica"
     }
   ]
 }
