@@ -1,56 +1,56 @@
 {
-  "generatedAt": "2026-12-07T11:50:20.093Z",
+  "generatedAt": "2026-12-14T17:45:07.724Z",
   "topic": "health",
-  "weekOf": "2026-12-07",
-  "lead": "Exploring the intersection of technology and health, this brief highlights key developments in health tech, data security, and the implications of AI in healthcare.",
+  "weekOf": "2026-12-14",
+  "lead": "Exploring the intersection of technology and health in 2026, from AI innovations in healthcare to the challenges of data security.",
   "stories": [
     {
-      "title": "Children’s smartwatches with calorie counters spark eating disorder fears",
-      "link": "https://www.theguardian.com/technology/2026/dec/02/barbie-smartwatch-eating-disorder-fears-calorie-counting-feature",
-      "summary": "Health experts are raising alarms about children's smartwatches that include calorie counting features, fearing they may encourage unhealthy behaviors and lead to eating disorders. Devices marketed to children should prioritize their mental well-being rather than tracking calories, as this could promote obsessive behavior around food and body image.",
-      "source": "The Guardian Australia"
+      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+      "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+      "summary": "A new report reveals that healthcare CEOs in the U.S. earned an average of $17 million last year, marking a 19% increase despite rising medical bills for patients. This disparity highlights the ongoing debate about healthcare costs and the financial burdens faced by Americans, raising questions about the sustainability of such executive compensation in the face of widespread financial distress.",
+      "source": "Ars Technica"
     },
     {
-      "title": "Monash IVF says hackers used social engineering to copy patient data",
-      "link": "https://www.itnews.com.au/news/monash-ivf-says-hackers-used-social-engineering-to-copy-patient-data-630868?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
-      "summary": "Monash IVF has reported a significant data breach where hackers employed social engineering tactics to access sensitive patient information, including health records and bank details. This incident underscores the vulnerabilities in healthcare data security and the critical need for robust protective measures against such attacks.",
+      "title": "Morocco arrests suspected KAZU operator over ManageMyHealth breach",
+      "link": "https://www.itnews.com.au/news/morocco-arrests-suspected-kazu-operator-over-managemyhealth-breach-631073?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+      "summary": "In a significant cybersecurity development, Moroccan authorities have arrested an individual linked to the KAZU group, suspected of orchestrating a breach of the ManageMyHealth patient portal. This incident underscores the ongoing vulnerabilities in healthcare data security and the importance of protecting sensitive patient information.",
       "source": "IT News"
+    },
+    {
+      "title": "Former iSelect execs raise $2.9 million for AI health insurance broker",
+      "link": "https://www.startupdaily.net/topic/funding/former-iselect-execs-raise-2-9-million-for-ai-health-insurance-broker/",
+      "summary": "A new AI-driven health insurance broker, Konkrd, has successfully raised $2.9 million to enhance its platform, which aims to streamline policy management and uncover hidden exclusions in health coverage. This funding reflects a growing trend of leveraging AI to improve transparency and efficiency in the healthcare insurance sector.",
+      "source": "Startup Daily"
     },
     {
       "title": "‘Deeply sorry’: Monash IVF hackers took sensitive health and bank details",
       "link": "https://www.smh.com.au/technology/deeply-sorry-monash-ivf-hackers-took-sensitive-health-and-bank-details-20261204-p61jt4.html?ref=rss&utm_medium=rss&utm_source=rss_technology",
-      "summary": "Following a data breach, Monash IVF has expressed deep regret over the theft of sensitive health and financial information from patients. The incident highlights the ongoing challenges healthcare organizations face in safeguarding personal data and the potential consequences of inadequate cybersecurity.",
+      "summary": "Monash IVF has publicly apologized after a data breach exposed sensitive health and financial information of its patients. This incident highlights the critical need for enhanced cybersecurity measures within the healthcare sector to protect patient privacy and maintain trust.",
       "source": "Sydney Morning Herald"
-    },
-    {
-      "title": "St Vincent's Hospital Melbourne and Grampians Health sign Epic for shared EMR",
-      "link": "https://www.itnews.com.au/news/st-vincents-hospital-melbourne-and-grampians-health-sign-epic-for-shared-emr-630813?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
-      "summary": "St Vincent's Hospital Melbourne and Grampians Health have partnered to implement Epic's electronic medical records (EMR) system, aiming to enhance patient care through shared data access. This collaboration represents a significant step towards integrated healthcare delivery, leveraging technology to improve health outcomes.",
-      "source": "IT News"
     },
     {
       "title": "Seven Things That Surprised Me About Apple's New Health App",
       "link": "https://lifehacker.com/health/things-that-surprised-me-about-apples-new-health-app?utm_medium=RSS",
-      "summary": "Apple's new Health app introduces innovative features aimed at enhancing user engagement with personal health data. The app's Longevity tab, among other functionalities, promises to provide users with insights and tools to better manage their health, reflecting the growing trend of personalized health technology.",
+      "summary": "Apple's latest health app introduces several innovative features aimed at enhancing user engagement and health management. The app includes a Longevity tab that focuses on promoting healthier lifestyles, showcasing Apple's commitment to integrating technology with personal health and wellness.",
       "source": "Lifehacker"
     },
     {
-      "title": "AI development life cycle: how to move from pilots to real value",
-      "link": "https://www.cio.com/article/4254639/ai-development-life-cycle-how-to-move-from-pilots-to-real-value.html",
-      "summary": "AI is transforming software development, particularly in healthcare, where it can enhance efficiency and patient outcomes. Organizations are encouraged to integrate AI throughout their development processes to realize significant productivity gains and improve service delivery in healthcare settings.",
+      "title": "Architecting the enterprise at the threshold of technological singularity",
+      "link": "https://www.cio.com/article/4259930/architecting-the-enterprise-at-the-threshold-of-technological-singularity.html",
+      "summary": "As we approach a new era of technological capabilities, CIOs are urged to rethink enterprise architecture in light of AI and quantum computing advancements. This article discusses the potential implications of these technologies on decision-making processes and the need for robust governance frameworks to manage their integration into healthcare and other sectors.",
       "source": "CIO"
     },
     {
-      "title": "AWS European Sovereign Cloud: Architecture, Assurance, and Compliance",
-      "link": "https://www.cio.com/article/4253219/aws-european-sovereign-cloud-architecture-assurance-and-compliance.html",
-      "summary": "AWS has launched its European Sovereign Cloud, designed to meet stringent data residency and compliance requirements crucial for healthcare organizations. This initiative aims to provide a secure and compliant cloud infrastructure that supports the sensitive nature of health data while fostering innovation.",
-      "source": "CIO"
+      "title": "Amazon Deals of the Day: Put Your Health and Wellness Goals First With Over $100 Off the Samsung Galaxy Watch 8",
+      "link": "https://www.cnet.com/deals/amazon-deals-of-the-day-2026-12-14/",
+      "summary": "Amazon is offering significant discounts on health-focused tech, including the Samsung Galaxy Watch 8, which supports users in achieving their wellness goals. This promotion reflects the increasing consumer interest in wearable technology as a means to monitor health and fitness.",
+      "source": "CNET"
     },
     {
-      "title": "Hungryroot Coupon Codes: 30% Off This December 2026",
-      "link": "https://www.wired.com/story/hungryroot-promo-code/",
-      "summary": "Hungryroot is offering discounts on healthy grocery deliveries, promoting convenient access to nutritious food options. This aligns with the growing trend of technology-driven solutions aimed at improving dietary habits and overall health.",
-      "source": "Wired"
+      "title": "Fitbit Deals: Save Up to $80 and Start the New Year With Healthier Habits",
+      "link": "https://www.cnet.com/deals/best-fitbit-deals/",
+      "summary": "Fitbit is running promotions that allow consumers to save up to $80 on various devices, encouraging healthier habits as the new year approaches. This trend emphasizes the growing market for fitness trackers and health monitoring devices as individuals prioritize their well-being.",
+      "source": "CNET"
     }
   ]
 }
