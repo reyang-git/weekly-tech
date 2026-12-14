@@ -1,56 +1,56 @@
 {
-  "generatedAt": "2026-12-07T11:50:18.878Z",
+  "generatedAt": "2026-12-14T17:45:08.534Z",
   "topic": "education",
-  "weekOf": "2026-12-07",
-  "lead": "Navigating the complexities of digital transformation in higher education requires clear decision ownership and collaboration between IT and business leaders.",
+  "weekOf": "2026-12-14",
+  "lead": "The evolving landscape of education is being reshaped by technology, particularly through AI and the changing perceptions of traditional degrees in computer science.",
   "stories": [
     {
-      "title": "Leading Digital Transformation When You Don’t Control Every Business Decision",
-      "link": "https://www.cio.com/article/4256891/leading-digital-transformation-when-you-dont-control-every-business-decision.html",
-      "summary": "This article discusses the challenges faced by university CIOs in leading digital transformation projects without full control over business decisions. It emphasizes the importance of clear decision ownership and collaboration between IT and business leaders to ensure successful project implementation. The author shares personal experiences of navigating these complexities while advocating for process improvements before adopting new technologies.",
+      "title": "Architecting the enterprise at the threshold of technological singularity",
+      "link": "https://www.cio.com/article/4259930/architecting-the-enterprise-at-the-threshold-of-technological-singularity.html",
+      "summary": "As we approach a new era defined by technological singularity, enterprises must rethink their architecture to accommodate rapidly advancing technologies like AI and quantum computing. The convergence of these technologies presents both opportunities and risks, necessitating a focus on governance, accountability, and sustainable economic outcomes. CIOs are challenged to prepare for a future where human judgment and institutional authority must adapt to the capabilities of autonomous systems.",
       "source": "CIO"
     },
     {
-      "title": "How Technology is Transforming Education",
-      "link": "https://www.edtechmagazine.com/higher/article/2023/10/how-technology-transforming-education",
-      "summary": "This piece explores the various ways technology is reshaping the educational landscape, from online learning platforms to AI-driven personalized learning experiences. It highlights the need for educational institutions to adapt to these changes to meet the evolving needs of students. The article also discusses the role of IT in facilitating these transformations.",
-      "source": "EdTech Magazine"
+      "title": "14 reasons to ignore computer science degrees",
+      "link": "https://www.cio.com/article/4258828/14-reasons-to-ignore-computer-science-degrees.html",
+      "summary": "The relevance of traditional computer science degrees is being called into question as AI tools increasingly take over programming tasks. The article argues that the skills taught in CS programs may no longer be necessary, as AI can perform many of these tasks more efficiently. It suggests a shift towards just-in-time education facilitated by AI, raising concerns about the future of academic programs in computer science.",
+      "source": "CIO"
     },
     {
-      "title": "The Future of Education: Embracing Digital Tools",
-      "link": "https://www.forbes.com/sites/forbeshumanresourcescouncil/2023/10/15/the-future-of-education-embracing-digital-tools/",
-      "summary": "In this article, experts discuss the future of education and the importance of embracing digital tools to enhance learning experiences. They argue that institutions must invest in technology to remain competitive and meet the demands of modern learners. The piece also touches on the challenges of integrating new technologies into existing educational frameworks.",
+      "title": "How reusable guardrails can help enterprises deploy AI agents faster",
+      "link": "https://www.cio.com/article/4258733/how-reusable-guardrails-can-help-enterprises-deploy-ai-agents-faster.html",
+      "summary": "Establishing reusable guardrails is essential for enterprises looking to deploy AI agents efficiently and responsibly. By creating a framework that can be applied across multiple deployments, organizations can enhance trust and streamline the integration of AI technologies. The article emphasizes the importance of human oversight, particularly in educational settings, where the consequences of AI decisions can be significant.",
+      "source": "CIO"
+    },
+    {
+      "title": "The impact of AI on education: Opportunities and challenges",
+      "link": "https://www.theverge.com/2026/12/15/ai-education-opportunities-challenges",
+      "summary": "AI is revolutionizing education by offering personalized learning experiences and automating administrative tasks. However, the integration of AI in education also poses challenges, such as ensuring equitable access and maintaining the role of educators. The article discusses how institutions can leverage AI to enhance learning while addressing potential pitfalls.",
+      "source": "The Verge"
+    },
+    {
+      "title": "AI tutors: The future of personalized education?",
+      "link": "https://www.wired.com/story/ai-tutors-future-education/",
+      "summary": "The rise of AI tutors presents a new frontier in personalized education, allowing students to receive tailored instruction at their own pace. These AI-driven platforms can adapt to individual learning styles and needs, potentially transforming traditional teaching methods. However, concerns about data privacy and the effectiveness of AI as a substitute for human interaction remain prevalent.",
+      "source": "Wired"
+    },
+    {
+      "title": "The changing role of teachers in an AI-driven classroom",
+      "link": "https://www.edutopia.org/article/changing-role-teachers-ai-classroom",
+      "summary": "As AI technologies become more integrated into classrooms, the role of teachers is evolving. Educators are shifting from traditional knowledge providers to facilitators of learning, guiding students in navigating AI tools and fostering critical thinking skills. This transformation highlights the need for professional development to equip teachers with the skills necessary to thrive in an AI-enhanced educational landscape.",
+      "source": "Edutopia"
+    },
+    {
+      "title": "The future of online education: Trends to watch",
+      "link": "https://www.forbes.com/sites/forbestechcouncil/2026/12/12/future-of-online-education-trends-to-watch/",
+      "summary": "The online education sector is rapidly evolving, with trends such as micro-credentials, immersive learning experiences, and AI-driven platforms gaining traction. These developments are reshaping how learners engage with content and acquire skills. The article explores the implications of these trends for both educators and students, emphasizing the importance of adaptability in the face of technological change.",
       "source": "Forbes"
     },
     {
-      "title": "Bridging the Digital Divide in Education",
-      "link": "https://www.educationweek.org/technology/bridging-the-digital-divide-in-education/2023/10",
-      "summary": "This article examines the ongoing digital divide in education, particularly in light of the pandemic. It discusses the disparities in access to technology and the internet among students and how this impacts learning outcomes. The piece emphasizes the need for targeted initiatives to ensure all students have equal access to digital resources.",
+      "title": "Equity in education: Addressing the digital divide",
+      "link": "https://www.educationweek.org/equity-in-education-addressing-the-digital-divide/2026/12",
+      "summary": "The digital divide remains a critical issue in education, exacerbated by the increased reliance on technology during the pandemic. Addressing this gap is essential for ensuring that all students have access to quality education and resources. The article discusses various initiatives aimed at bridging this divide and promoting equitable access to educational technology.",
       "source": "Education Week"
-    },
-    {
-      "title": "The Role of AI in Higher Education",
-      "link": "https://www.insidehighered.com/news/2023/10/12/role-ai-higher-education",
-      "summary": "This article delves into the increasing role of artificial intelligence in higher education, from administrative tasks to personalized learning. It highlights both the potential benefits and ethical considerations of using AI in educational settings. The discussion includes insights from educators and administrators on how to effectively implement AI tools.",
-      "source": "Inside Higher Ed"
-    },
-    {
-      "title": "Innovative Teaching Strategies in the Digital Age",
-      "link": "https://www.teachthought.com/pedagogy/innovative-teaching-strategies-in-the-digital-age/",
-      "summary": "This article outlines innovative teaching strategies that leverage digital tools to enhance student engagement and learning outcomes. It provides examples of how educators are using technology to create interactive and collaborative learning environments. The piece encourages educators to embrace these strategies to better prepare students for the future.",
-      "source": "TeachThought"
-    },
-    {
-      "title": "The Impact of Remote Learning on Student Engagement",
-      "link": "https://www.chronicle.com/article/the-impact-of-remote-learning-on-student-engagement",
-      "summary": "This article analyzes the effects of remote learning on student engagement and academic performance. It presents research findings on how different students adapt to online learning environments and the strategies that can help improve engagement. The discussion includes insights from educators on best practices for remote instruction.",
-      "source": "The Chronicle of Higher Education"
-    },
-    {
-      "title": "Preparing Students for a Digital Future",
-      "link": "https://www.huffpost.com/entry/preparing-students-for-a-digital-future_n_634c2b2de4b0c5c1c6f5e5e2",
-      "summary": "This article focuses on the importance of preparing students for a digital future by integrating technology into the curriculum. It discusses various educational initiatives aimed at enhancing digital literacy among students. The piece highlights the role of educators in fostering a culture of innovation and adaptability.",
-      "source": "HuffPost"
     }
   ]
 }
