@@ -1,56 +1,56 @@
 {
-  "generatedAt": "2026-12-07T11:50:20.193Z",
+  "generatedAt": "2026-12-14T17:45:06.452Z",
   "topic": "robotics",
-  "weekOf": "2026-12-07",
-  "lead": "Robotics technology continues to advance across various sectors, from defense to retail, emphasizing the need for enhanced security and operational resilience.",
+  "weekOf": "2026-12-14",
+  "lead": "Robotics and AI are rapidly transforming industries, with enterprises facing the challenge of integrating these technologies responsibly and effectively.",
   "stories": [
     {
-      "title": "UK defence AI startup Arondite raises $30M Series A led by HV",
-      "link": "https://thenextweb.com/news/arondite-series-a-30m-hv-defence-ai",
-      "summary": "Arondite, a London-based defense technology startup, has successfully raised $30 million in a Series A funding round led by HV Capital. The company is known for its software, Cobalt, which integrates organizational data to enhance operational capabilities. This funding will likely bolster its position in the defense sector, where AI and robotics are increasingly pivotal.",
-      "source": "The Next Web"
-    },
-    {
-      "title": "Securing the physical flow of commerce: a retail leader’s resilience imperative",
-      "link": "https://www.cio.com/article/4255961/securing-the-physical-flow-of-commerce-a-retail-leaders-resilience-imperative.html",
-      "summary": "As retail operations become more interconnected through automation and robotics, the risk of cyber incidents has escalated. A recent survey revealed that 62% of retail organizations experienced operational cyber incidents in the past year, highlighting vulnerabilities in automated systems like robotic picking arms and conveyor sortation controllers. The article emphasizes the need for robust cybersecurity measures to protect these critical infrastructures from potential threats.",
-      "source": "CIO"
-    },
-    {
-      "title": "AI-Powered Robotics: The Future of Automation",
-      "link": "https://www.wired.com/story/ai-robotics-automation-future/",
-      "summary": "The integration of AI into robotics is transforming industries by enhancing automation capabilities. This article explores how AI-driven robots are improving efficiency in manufacturing, logistics, and even healthcare. The potential for these technologies to revolutionize workflows and reduce human error is significant, but it also raises questions about job displacement and the ethical use of AI.",
-      "source": "Wired"
-    },
-    {
-      "title": "Robotics in Retail: Enhancing Customer Experience",
-      "link": "https://www.theverge.com/2026/12/05/robotics-retail-customer-experience",
-      "summary": "Retailers are increasingly adopting robotics to enhance customer experiences and streamline operations. From automated checkout systems to robotic assistants, these technologies are reshaping how consumers interact with stores. The article discusses various implementations and their impact on efficiency and customer satisfaction.",
+      "title": "Stack Overflow’s boss insists it isn’t dying",
+      "link": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+      "summary": "In a recent podcast, Stack Overflow CEO Prashanth Chandrasekar discussed the evolving role of AI in software development, emphasizing how AI agents are reshaping coding practices. With enterprises increasingly relying on AI, he highlighted the need for organizations to adapt their software development processes and rethink their business models. The conversation also touched on the future of coding and the implications of AI on traditional programming roles.",
       "source": "The Verge"
     },
     {
-      "title": "The Role of Robotics in Supply Chain Resilience",
-      "link": "https://www.forbes.com/sites/forbestechcouncil/2026/12/01/the-role-of-robotics-in-supply-chain-resilience/",
-      "summary": "Robotics plays a crucial role in building supply chain resilience, especially in the face of disruptions. This article outlines how automated systems can enhance logistics efficiency and reduce reliance on manual labor. It also highlights the importance of integrating robotics with cybersecurity measures to protect against operational risks.",
+      "title": "Architecting the enterprise at the threshold of technological singularity",
+      "link": "https://www.cio.com/article/4259930/architecting-the-enterprise-at-the-threshold-of-technological-singularity.html",
+      "summary": "As technology evolves, enterprises must prepare for a future where AI, quantum computing, and robotics converge. This article discusses the importance of architecting organizations to leverage these technologies while maintaining governance and accountability. The author proposes a 'Singularity Transition Continuum' to guide strategic planning, emphasizing the need for decision sovereignty and operational resilience in the face of rapid technological advancements.",
+      "source": "CIO"
+    },
+    {
+      "title": "The Future of Robotics: Trends and Innovations",
+      "link": "https://www.roboticsbusinessreview.com/featured/the-future-of-robotics-trends-and-innovations/",
+      "summary": "This article explores the latest trends and innovations in robotics, including advancements in AI integration, autonomous systems, and collaborative robots (cobots). It highlights how these technologies are being adopted across various sectors, such as manufacturing, healthcare, and logistics, and discusses the potential impact on the workforce and operational efficiency.",
+      "source": "Robotics Business Review"
+    },
+    {
+      "title": "AI and Robotics: A New Era of Automation",
+      "link": "https://www.forbes.com/sites/bernardmarr/2026/12/12/ai-and-robotics-a-new-era-of-automation/",
+      "summary": "Forbes discusses how AI and robotics are ushering in a new era of automation, transforming industries and creating new opportunities. The article emphasizes the importance of understanding the ethical implications of these technologies and the need for businesses to adapt to the changing landscape. It also highlights successful case studies of companies leveraging AI and robotics to enhance productivity.",
       "source": "Forbes"
     },
     {
-      "title": "The Future of Robotics: Trends to Watch",
-      "link": "https://www.techcrunch.com/2026/12/02/future-of-robotics-trends/",
-      "summary": "As robotics technology evolves, several key trends are emerging that could shape the future of the industry. This article discusses advancements in AI, machine learning, and collaborative robots (cobots) that are making robots more adaptable and efficient. The implications for various sectors, including manufacturing and healthcare, are profound.",
-      "source": "TechCrunch"
+      "title": "The Rise of Autonomous Robots in Industry",
+      "link": "https://www.industryweek.com/technology-and-iiot/article/21254007/the-rise-of-autonomous-robots-in-industry",
+      "summary": "This article examines the increasing adoption of autonomous robots in various industries, focusing on their capabilities and the benefits they bring to operations. It discusses the challenges companies face in integrating these robots into existing workflows and the importance of training and support to maximize their potential.",
+      "source": "IndustryWeek"
     },
     {
-      "title": "Cybersecurity Challenges in Automated Environments",
-      "link": "https://www.securitymagazine.com/articles/100123-cybersecurity-challenges-in-automated-environments",
-      "summary": "The rise of automation and robotics in various sectors brings significant cybersecurity challenges. This article examines how interconnected systems can be vulnerable to cyberattacks, particularly in retail and logistics. It stresses the importance of implementing comprehensive security strategies to protect these automated environments from threats.",
-      "source": "Security Magazine"
-    },
-    {
-      "title": "Advancements in Robotic Surgery: A New Era of Precision",
-      "link": "https://www.healthcareitnews.com/news/advancements-robotic-surgery-new-era-precision",
-      "summary": "Robotic surgery is advancing rapidly, offering new levels of precision and control in medical procedures. This article explores the latest innovations in robotic surgical systems and their benefits for patient outcomes. As these technologies become more prevalent, they are expected to transform surgical practices and improve recovery times.",
+      "title": "How Robotics is Changing Healthcare",
+      "link": "https://www.healthcareitnews.com/news/how-robotics-changing-healthcare",
+      "summary": "Healthcare is experiencing a revolution thanks to robotics, with applications ranging from surgical assistance to patient care. This article explores how robotic technologies are improving outcomes, enhancing precision, and reducing costs in healthcare settings. It also addresses the challenges of implementing these technologies in clinical environments.",
       "source": "Healthcare IT News"
+    },
+    {
+      "title": "The Future of Work: Robotics and AI Integration",
+      "link": "https://www.weforum.org/agenda/2026/12/future-of-work-robotics-ai-integration/",
+      "summary": "The World Economic Forum discusses the implications of robotics and AI integration on the future of work. The article highlights how these technologies can complement human workers, improve efficiency, and create new job opportunities. It emphasizes the need for reskilling and upskilling to prepare the workforce for this transition.",
+      "source": "World Economic Forum"
+    },
+    {
+      "title": "Robotics in Agriculture: A Growing Trend",
+      "link": "https://www.agriculture.com/technology/robotics-in-agriculture-a-growing-trend",
+      "summary": "Robotics is making significant inroads in agriculture, with innovations improving efficiency and productivity. This article explores the various applications of robotics in farming, from planting to harvesting, and discusses the benefits and challenges of adopting these technologies in the agricultural sector.",
+      "source": "Agriculture.com"
     }
   ]
 }
