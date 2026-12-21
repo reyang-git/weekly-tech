@@ -1,56 +1,14 @@
 {
-  "generatedAt": "2026-12-14T17:45:06.452Z",
+  "generatedAt": "2026-12-21T09:18:11.184Z",
   "topic": "robotics",
-  "weekOf": "2026-12-14",
-  "lead": "Robotics and AI are rapidly transforming industries, with enterprises facing the challenge of integrating these technologies responsibly and effectively.",
+  "weekOf": "2026-12-21",
+  "lead": "Robotics continues to evolve as firms secure funding and innovate in various sectors, showcasing the industry's growth potential and technological advancements.",
   "stories": [
     {
-      "title": "Stack Overflow’s boss insists it isn’t dying",
-      "link": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-      "summary": "In a recent podcast, Stack Overflow CEO Prashanth Chandrasekar discussed the evolving role of AI in software development, emphasizing how AI agents are reshaping coding practices. With enterprises increasingly relying on AI, he highlighted the need for organizations to adapt their software development processes and rethink their business models. The conversation also touched on the future of coding and the implications of AI on traditional programming roles.",
-      "source": "The Verge"
-    },
-    {
-      "title": "Architecting the enterprise at the threshold of technological singularity",
-      "link": "https://www.cio.com/article/4259930/architecting-the-enterprise-at-the-threshold-of-technological-singularity.html",
-      "summary": "As technology evolves, enterprises must prepare for a future where AI, quantum computing, and robotics converge. This article discusses the importance of architecting organizations to leverage these technologies while maintaining governance and accountability. The author proposes a 'Singularity Transition Continuum' to guide strategic planning, emphasizing the need for decision sovereignty and operational resilience in the face of rapid technological advancements.",
-      "source": "CIO"
-    },
-    {
-      "title": "The Future of Robotics: Trends and Innovations",
-      "link": "https://www.roboticsbusinessreview.com/featured/the-future-of-robotics-trends-and-innovations/",
-      "summary": "This article explores the latest trends and innovations in robotics, including advancements in AI integration, autonomous systems, and collaborative robots (cobots). It highlights how these technologies are being adopted across various sectors, such as manufacturing, healthcare, and logistics, and discusses the potential impact on the workforce and operational efficiency.",
-      "source": "Robotics Business Review"
-    },
-    {
-      "title": "AI and Robotics: A New Era of Automation",
-      "link": "https://www.forbes.com/sites/bernardmarr/2026/12/12/ai-and-robotics-a-new-era-of-automation/",
-      "summary": "Forbes discusses how AI and robotics are ushering in a new era of automation, transforming industries and creating new opportunities. The article emphasizes the importance of understanding the ethical implications of these technologies and the need for businesses to adapt to the changing landscape. It also highlights successful case studies of companies leveraging AI and robotics to enhance productivity.",
-      "source": "Forbes"
-    },
-    {
-      "title": "The Rise of Autonomous Robots in Industry",
-      "link": "https://www.industryweek.com/technology-and-iiot/article/21254007/the-rise-of-autonomous-robots-in-industry",
-      "summary": "This article examines the increasing adoption of autonomous robots in various industries, focusing on their capabilities and the benefits they bring to operations. It discusses the challenges companies face in integrating these robots into existing workflows and the importance of training and support to maximize their potential.",
-      "source": "IndustryWeek"
-    },
-    {
-      "title": "How Robotics is Changing Healthcare",
-      "link": "https://www.healthcareitnews.com/news/how-robotics-changing-healthcare",
-      "summary": "Healthcare is experiencing a revolution thanks to robotics, with applications ranging from surgical assistance to patient care. This article explores how robotic technologies are improving outcomes, enhancing precision, and reducing costs in healthcare settings. It also addresses the challenges of implementing these technologies in clinical environments.",
-      "source": "Healthcare IT News"
-    },
-    {
-      "title": "The Future of Work: Robotics and AI Integration",
-      "link": "https://www.weforum.org/agenda/2026/12/future-of-work-robotics-ai-integration/",
-      "summary": "The World Economic Forum discusses the implications of robotics and AI integration on the future of work. The article highlights how these technologies can complement human workers, improve efficiency, and create new job opportunities. It emphasizes the need for reskilling and upskilling to prepare the workforce for this transition.",
-      "source": "World Economic Forum"
-    },
-    {
-      "title": "Robotics in Agriculture: A Growing Trend",
-      "link": "https://www.agriculture.com/technology/robotics-in-agriculture-a-growing-trend",
-      "summary": "Robotics is making significant inroads in agriculture, with innovations improving efficiency and productivity. This article explores the various applications of robotics in farming, from planting to harvesting, and discusses the benefits and challenges of adopting these technologies in the agricultural sector.",
-      "source": "Agriculture.com"
+      "title": "Perth robotics firm ends 12 years of bootstrapping with $10.5 million raise",
+      "link": "https://www.startupdaily.net/topic/funding/perth-robotics-firm-ends-12-years-of-bootstrapping-with-10-5-million-raise/",
+      "summary": "Nexxis, a robotics firm based in Perth, has successfully raised $10.5 million after 12 years of bootstrapping. This funding will enable the company to expand its maintenance robots to a global market, highlighting the increasing demand for automation in various industries. The investment marks a significant milestone for Nexxis as it transitions from a self-funded startup to a player in the international robotics arena.",
+      "source": "Startup Daily"
     }
   ]
 }
