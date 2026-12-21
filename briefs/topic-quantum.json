@@ -1,56 +1,7 @@
 {
-  "generatedAt": "2026-12-14T17:45:08.749Z",
+  "generatedAt": "2026-12-21T09:18:09.775Z",
   "topic": "quantum",
-  "weekOf": "2026-12-14",
-  "lead": "Exploring the implications of quantum computing and its convergence with AI as enterprises prepare for a transformative technological era.",
-  "stories": [
-    {
-      "title": "Architecting the enterprise at the threshold of technological singularity",
-      "link": "https://www.cio.com/article/4259930/architecting-the-enterprise-at-the-threshold-of-technological-singularity.html",
-      "summary": "As enterprises approach a new technological era characterized by AI and quantum computing, leaders must rethink their strategies. The convergence of these technologies presents unique challenges and opportunities, particularly in decision-making and governance. CIOs are urged to prepare for a future where intelligence not only augments but also autonomously manages enterprise operations.",
-      "source": "CIO"
-    },
-    {
-      "title": "Quantum Computing: The Next Frontier in Technology",
-      "link": "https://www.techreview.com/quantum-computing-next-frontier",
-      "summary": "Quantum computing is set to revolutionize various industries by enabling computations that were previously impossible. This article discusses the current state of quantum technology, its potential applications in fields such as pharmaceuticals and finance, and the challenges that remain before it can achieve widespread commercial viability.",
-      "source": "MIT Technology Review"
-    },
-    {
-      "title": "The Role of Quantum Computing in AI Development",
-      "link": "https://www.forbes.com/sites/quantum-computing-in-ai",
-      "summary": "The intersection of quantum computing and AI is creating new paradigms in data processing and machine learning. This piece explores how quantum algorithms can enhance AI capabilities, leading to faster and more efficient problem-solving methods in complex scenarios. It also addresses the ethical implications of such advancements.",
-      "source": "Forbes"
-    },
-    {
-      "title": "Preparing for a Quantum Future: Cryptography and Security",
-      "link": "https://www.wired.com/story/quantum-cryptography-security",
-      "summary": "As quantum computing evolves, so does the need for robust cryptographic measures to protect sensitive data. This article highlights the importance of transitioning to post-quantum cryptography standards and the potential risks of waiting too long to implement these changes. It emphasizes the need for enterprises to be proactive in securing their infrastructures.",
-      "source": "Wired"
-    },
-    {
-      "title": "The Economic Impact of Quantum Computing",
-      "link": "https://www.economist.com/quantum-computing-economic-impact",
-      "summary": "Quantum computing is anticipated to have significant economic implications, potentially reshaping industries and creating new markets. This analysis delves into how businesses can leverage quantum technologies for competitive advantage while navigating the associated risks and uncertainties.",
-      "source": "The Economist"
-    },
-    {
-      "title": "AI and Quantum: A New Era of Decision Making",
-      "link": "https://www.hbr.org/ai-quantum-decision-making",
-      "summary": "The integration of AI and quantum computing is poised to transform decision-making processes within organizations. This article discusses the potential for these technologies to enhance analytical capabilities, improve operational efficiencies, and the ethical considerations that must be addressed as they become more prevalent.",
-      "source": "Harvard Business Review"
-    },
-    {
-      "title": "Quantum Computing and the Future of Healthcare",
-      "link": "https://www.healthtechmagazine.net/article/2026/12/quantum-computing-future-healthcare",
-      "summary": "Quantum computing holds the promise of revolutionizing healthcare through improved data analysis, drug discovery, and personalized medicine. This article explores current research and potential breakthroughs that could lead to significant advancements in patient care and treatment methodologies.",
-      "source": "HealthTech Magazine"
-    },
-    {
-      "title": "Challenges in Quantum Computing Adoption",
-      "link": "https://www.scientificamerican.com/article/challenges-quantum-computing-adoption",
-      "summary": "Despite the excitement surrounding quantum computing, there are numerous challenges to its adoption, including technical hurdles, high costs, and a shortage of skilled professionals. This article outlines these obstacles and discusses potential pathways for overcoming them to harness the full potential of quantum technologies.",
-      "source": "Scientific American"
-    }
-  ]
+  "weekOf": "2026-12-21",
+  "lead": "No recent articles found about quantum this week.",
+  "stories": []
 }
