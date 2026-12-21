@@ -1,56 +1,56 @@
 {
-  "generatedAt": "2026-12-14T17:45:07.724Z",
+  "generatedAt": "2026-12-21T09:18:10.648Z",
   "topic": "health",
-  "weekOf": "2026-12-14",
-  "lead": "Exploring the intersection of technology and health in 2026, from AI innovations in healthcare to the challenges of data security.",
+  "weekOf": "2026-12-21",
+  "lead": "Exploring the latest advancements and challenges in health technology, from AI-driven beauty advice to innovative health tracking devices.",
   "stories": [
     {
-      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
-      "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-      "summary": "A new report reveals that healthcare CEOs in the U.S. earned an average of $17 million last year, marking a 19% increase despite rising medical bills for patients. This disparity highlights the ongoing debate about healthcare costs and the financial burdens faced by Americans, raising questions about the sustainability of such executive compensation in the face of widespread financial distress.",
-      "source": "Ars Technica"
+      "title": "‘It’s me but not me’: can AI give good beauty advice?",
+      "link": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
+      "summary": "As AI technology evolves, many are turning to platforms like Claude and ChatGPT for beauty advice. Users upload selfies and receive personalized suggestions on looking healthier without invasive procedures. While some report positive changes, the reliability of AI-generated beauty tips raises questions about authenticity and effectiveness.",
+      "source": "The Guardian"
     },
     {
-      "title": "Morocco arrests suspected KAZU operator over ManageMyHealth breach",
-      "link": "https://www.itnews.com.au/news/morocco-arrests-suspected-kazu-operator-over-managemyhealth-breach-631073?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
-      "summary": "In a significant cybersecurity development, Moroccan authorities have arrested an individual linked to the KAZU group, suspected of orchestrating a breach of the ManageMyHealth patient portal. This incident underscores the ongoing vulnerabilities in healthcare data security and the importance of protecting sensitive patient information.",
-      "source": "IT News"
+      "title": "That 'Health Age' Score Is Really Just Vanity Points",
+      "link": "https://lifehacker.com/health/what-that-health-age-score-actually-means?utm_medium=RSS",
+      "summary": "Health apps often assign users a 'health age' score, which can mislead individuals into thinking it reflects their actual health status. This metric is more about vanity than a true indicator of longevity or fitness, suggesting that users should focus on holistic health rather than arbitrary numbers.",
+      "source": "Lifehacker"
     },
     {
-      "title": "Former iSelect execs raise $2.9 million for AI health insurance broker",
-      "link": "https://www.startupdaily.net/topic/funding/former-iselect-execs-raise-2-9-million-for-ai-health-insurance-broker/",
-      "summary": "A new AI-driven health insurance broker, Konkrd, has successfully raised $2.9 million to enhance its platform, which aims to streamline policy management and uncover hidden exclusions in health coverage. This funding reflects a growing trend of leveraging AI to improve transparency and efficiency in the healthcare insurance sector.",
+      "title": "Meet Vocare, the startup helping Australia’s migrant care workers find their voice",
+      "link": "https://www.startupdaily.net/partner-content/vocare-australias-migrant-care-app-built-on-claude/",
+      "summary": "Vocare is a new startup addressing workforce shortages in Australia's healthcare sector by empowering multilingual care workers. Utilizing AI technology, it aims to enhance communication and support for these essential workers, highlighting the intersection of technology and healthcare.",
       "source": "Startup Daily"
+    },
+    {
+      "title": "Alcohol detox startup Clean Slate Clinic lands $9.3 million Series A",
+      "link": "https://www.startupdaily.net/topic/funding/alcohol-detox-startup-clean-slate-clinic-lands-9-3-million-series-a/",
+      "summary": "Clean Slate Clinic, a telehealth startup focused on alcohol detoxification, has successfully raised $9.3 million in Series A funding. This financial boost will help expand its services, which are crucial for addressing addiction in a more accessible manner.",
+      "source": "Startup Daily"
+    },
+    {
+      "title": "The Top-Rated Fitbit Air Is at Its Lowest Price Ever (and Will Arrive Before Christmas)",
+      "link": "https://lifehacker.com/tech/fitbit-air-sale-december-2026?utm_medium=RSS",
+      "summary": "The Fitbit Air, praised for its simplicity and effectiveness in fitness tracking, is now available at its lowest price. This device offers a range of health metrics, making it an ideal gift for those looking to monitor their wellness during the holiday season.",
+      "source": "Lifehacker"
+    },
+    {
+      "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
+      "link": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+      "summary": "A growing number of couples therapists are exploring the use of AI to assist in resolving relationship conflicts. While the integration of technology into therapy is controversial, some believe that AI can provide valuable insights and support for couples in distress.",
+      "source": "Wired"
+    },
+    {
+      "title": "Before connecting AI to ERP systems, answer these 5 questions",
+      "link": "https://www.cio.com/article/4261801/before-connecting-ai-to-erp-systems-answer-these-5-questions.html",
+      "summary": "As businesses look to integrate AI with their ERP systems, it's crucial to first identify the specific challenges they aim to solve. This strategic approach can help prevent costly failures and ensure that AI implementations genuinely enhance operational efficiency.",
+      "source": "CIO"
     },
     {
       "title": "‘Deeply sorry’: Monash IVF hackers took sensitive health and bank details",
       "link": "https://www.smh.com.au/technology/deeply-sorry-monash-ivf-hackers-took-sensitive-health-and-bank-details-20261204-p61jt4.html?ref=rss&utm_medium=rss&utm_source=rss_technology",
-      "summary": "Monash IVF has publicly apologized after a data breach exposed sensitive health and financial information of its patients. This incident highlights the critical need for enhanced cybersecurity measures within the healthcare sector to protect patient privacy and maintain trust.",
+      "summary": "Monash IVF has reported a data breach where hackers accessed sensitive health and financial information of patients. This incident underscores the vulnerabilities within healthcare data security and the critical need for robust protections in the digital age.",
       "source": "Sydney Morning Herald"
-    },
-    {
-      "title": "Seven Things That Surprised Me About Apple's New Health App",
-      "link": "https://lifehacker.com/health/things-that-surprised-me-about-apples-new-health-app?utm_medium=RSS",
-      "summary": "Apple's latest health app introduces several innovative features aimed at enhancing user engagement and health management. The app includes a Longevity tab that focuses on promoting healthier lifestyles, showcasing Apple's commitment to integrating technology with personal health and wellness.",
-      "source": "Lifehacker"
-    },
-    {
-      "title": "Architecting the enterprise at the threshold of technological singularity",
-      "link": "https://www.cio.com/article/4259930/architecting-the-enterprise-at-the-threshold-of-technological-singularity.html",
-      "summary": "As we approach a new era of technological capabilities, CIOs are urged to rethink enterprise architecture in light of AI and quantum computing advancements. This article discusses the potential implications of these technologies on decision-making processes and the need for robust governance frameworks to manage their integration into healthcare and other sectors.",
-      "source": "CIO"
-    },
-    {
-      "title": "Amazon Deals of the Day: Put Your Health and Wellness Goals First With Over $100 Off the Samsung Galaxy Watch 8",
-      "link": "https://www.cnet.com/deals/amazon-deals-of-the-day-2026-12-14/",
-      "summary": "Amazon is offering significant discounts on health-focused tech, including the Samsung Galaxy Watch 8, which supports users in achieving their wellness goals. This promotion reflects the increasing consumer interest in wearable technology as a means to monitor health and fitness.",
-      "source": "CNET"
-    },
-    {
-      "title": "Fitbit Deals: Save Up to $80 and Start the New Year With Healthier Habits",
-      "link": "https://www.cnet.com/deals/best-fitbit-deals/",
-      "summary": "Fitbit is running promotions that allow consumers to save up to $80 on various devices, encouraging healthier habits as the new year approaches. This trend emphasizes the growing market for fitness trackers and health monitoring devices as individuals prioritize their well-being.",
-      "source": "CNET"
     }
   ]
 }
