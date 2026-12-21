@@ -1,74 +1,68 @@
 {
-  "generatedAt": "2026-12-14T09:45:44.390Z",
-  "weekOf": "2026-12-14",
-  "lead": "This week in tech highlights significant developments in AI governance, cyber security incidents, and innovative tech launches across the globe.",
+  "generatedAt": "2026-12-21T00:50:52.121Z",
+  "weekOf": "2026-12-21",
+  "lead": "This week, the tech landscape is buzzing with innovations and significant developments, from AI advancements to cybersecurity challenges in Australia.",
   "themes": [
     "AI and Emerging Technologies",
-    "Cybersecurity",
-    "Innovation and New Product Launches",
     "Australian Tech Ecosystem",
-    "Startups and VC Deals"
+    "Cybersecurity",
+    "Startups and VC Deals",
+    "Innovation and New Product Launches"
   ],
   "stories": [
     {
-      "title": "South Korea’s free ‘AI for All’ service launches Tuesday to rival ChatGPT",
-      "link": "https://thenextweb.com/news/south-korea-ai-for-all-free-service-launch",
-      "summary": "South Korea is set to launch a government-backed AI service called 'AI for All', aimed at providing a local alternative to popular foreign products like OpenAI's ChatGPT. The initiative, backed by telecom firms, is designed to enhance AI accessibility for citizens and businesses alike, marking a significant step in the country's digital innovation strategy.",
-      "source": "The Next Web"
+      "title": "US FAA officials push for AI to take some air traffic control duties",
+      "link": "https://www.itnews.com.au/news/us-faa-officials-push-for-ai-to-take-some-air-traffic-control-duties-631220?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+      "summary": "US Federal Aviation Administration officials are advocating for the integration of AI into air traffic control operations. This move aims to enhance efficiency and safety in managing air traffic, although no timeline for implementation has been provided. The proposal reflects a growing trend towards utilizing AI in critical infrastructure sectors.",
+      "source": "IT News"
     },
     {
-      "title": "Australian PM asks AI companies to help fight AI-driven cyberattacks",
-      "link": "https://thenextweb.com/news/albanese-ai-chiefs-human-control-australia-cyberattacks",
-      "summary": "During a meeting at the G20 summit, Australian Prime Minister Anthony Albanese urged AI leaders from OpenAI, Anthropic, and Google to ensure that human oversight remains integral to AI development. This call comes in response to a surge in cyberattacks targeting Australian companies, emphasizing the need for responsible AI deployment.",
-      "source": "The Next Web"
-    },
-    {
-      "title": "UK accuses Russia of launching major cyber-attack on energy sector",
-      "link": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
-      "summary": "The UK government has publicly attributed a significant cyberattack on its energy infrastructure to Russia's FSB, marking a pivotal moment in international cyber relations. In retaliation, the UK plans to impose sanctions on the FSB unit involved, highlighting the ongoing geopolitical tensions surrounding cyber warfare.",
+      "title": "Welcome to the ‘Vulnpocalypse’, where everything online can be maliciously remote-controlled",
+      "link": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
+      "summary": "A new term, 'Vulnpocalypse', has emerged to describe the alarming rise of AI-driven cyber attacks that threaten to exploit vulnerabilities across digital infrastructures. The article discusses the potential implications for national security and the economy, emphasizing the urgent need for robust cybersecurity measures in Australia.",
       "source": "The Guardian"
     },
     {
-      "title": "Dario Amodei tells 60 Minutes ‘we don’t know how’ AI models work",
-      "link": "https://thenextweb.com/news/dario-amodei-60-minutes-dont-know-how-ai-speed-limit",
-      "summary": "In a revealing interview, Anthropic's CEO Dario Amodei discussed the complexities of AI model functionality, advocating for a legal speed limit on AI development. He emphasized the need for a cautious approach to AI advancements, suggesting that if safety cannot be assured, the development of new models should be reconsidered.",
-      "source": "The Next Web"
+      "title": "Australian of the Year Katherine Bennell-Pegg’s space bid grounded by funding dispute",
+      "link": "https://www.startupdaily.net/topic/space/australian-of-the-year-katherine-bennell-peggs-space-bid-grounded-by-funding-dispute/",
+      "summary": "Katherine Bennell-Pegg, named Australian of the Year, faces challenges in her quest to become an astronaut due to a funding dispute with the European Space Agency. This setback highlights the difficulties faced by individuals and startups in securing financial backing for ambitious projects in the space sector.",
+      "source": "Startup Daily"
     },
     {
-      "title": "Black Box wins $500M US data centre order, its largest ever",
-      "link": "https://thenextweb.com/news/black-box-500m-us-data-centre",
-      "summary": "Indian digital infrastructure firm Black Box has secured a monumental $500 million contract for a data center project in the US, marking its largest deal to date. This contract underscores the growing demand for data infrastructure as cloud computing and AI technologies continue to expand.",
-      "source": "The Next Web"
+      "title": "Kmart and Aldi Australia disclose cyberattacks",
+      "link": "https://www.itnews.com.au/news/kmart-and-aldi-australia-disclose-cyberattacks-631219?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+      "summary": "Kmart and Aldi Australia have reported cyberattacks, joining a growing list of companies targeted by malicious entities. These incidents raise concerns about data security and the need for enhanced protective measures within the retail sector, particularly as cyber threats become increasingly sophisticated.",
+      "source": "IT News"
     },
     {
-      "title": "Atlas Copco pulls internet-facing apps offline amid ongoing cyberattack",
-      "link": "https://thenextweb.com/news/atlas-copco-cyberattack-apps-offline",
-      "summary": "Swedish industrial giant Atlas Copco has temporarily taken its internet-facing applications offline in response to a cyberattack. The company is actively working on remediation efforts to secure its systems, reflecting the increasing vulnerability of industrial sectors to cyber threats.",
-      "source": "The Next Web"
+      "title": "‘AI Chernobyl’: Google engineer quits and sends the world a warning",
+      "link": "https://www.smh.com.au/technology/ai-chernobyl-google-engineer-quits-and-sends-the-world-a-warning-20261221-p61nuo.html?ref=rss&utm_medium=rss&utm_source=rss_technology",
+      "summary": "A prominent Google AI researcher has resigned, expressing deep concerns over the potential dangers of AI technology evolving beyond human control. This resignation has sparked discussions about the ethical implications and governance of AI development, highlighting the need for responsible innovation.",
+      "source": "Sydney Morning Herald"
     },
     {
-      "title": "Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world",
-      "link": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
-      "summary": "A widespread outage affected Meta's platforms, including Instagram, Facebook, and WhatsApp, causing significant disruptions for users globally. The incident highlights the challenges of maintaining robust infrastructure for major social media platforms amidst increasing user demands.",
-      "source": "The Guardian"
+      "title": "Apple's iOS won't autocorrect certain words and phrases for you — here's why",
+      "link": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
+      "summary": "A recent discovery reveals that Apple's iOS contains a hidden 'gray list' that prevents certain words and phrases from being autocorrected. This feature may be aimed at preserving user intent and reducing frustration, showcasing Apple's focus on user experience amidst ongoing software updates.",
+      "source": "Engadget"
     },
     {
-      "title": "planqc leads £14M UK project to build a 1,000-qubit quantum testbed",
-      "link": "https://thenextweb.com/news/planqc-beaqcon-14m-proqure-quantum-cambridge",
-      "summary": "German quantum computing company planqc is spearheading a £14 million project to develop a 1,000-qubit quantum testbed in Cambridge. This initiative, funded by the UK government, aims to advance quantum technology and enhance the UK's position in the global quantum race.",
-      "source": "The Next Web"
+      "title": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
+      "link": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/",
+      "summary": "As Tesla's Cybertruck production slows, the vehicle is gaining traction in the used market, with demand outpacing that of other pickup trucks. This trend reflects the Cybertruck's unique appeal and the evolving landscape of electric vehicles, particularly in the context of sustainability and innovation.",
+      "source": "Engadget"
     },
     {
-      "title": "Woolworths suffers $180m hit after cyber-attack as Australia Post stolen customer data offered for sale online",
-      "link": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses",
-      "summary": "Woolworths, Australia's largest supermarket chain, has reported a staggering $180 million loss following a cyber-attack that crippled its online shopping services. The incident underscores the escalating threat of cybercrime to major retailers and the broader implications for consumer data security.",
-      "source": "The Guardian Australia"
+      "title": "How CIOs can rescue ‘stranded’ agentic ROI",
+      "link": "https://www.cio.com/article/4263530/how-cios-can-rescue-stranded-agentic-roi.html",
+      "summary": "In a detailed analysis, experts discuss the concept of 'stranded ROI' in AI implementations, where isolated efficiency gains do not translate into broader business improvements. The article provides strategies for CIOs to connect AI efforts with overall business outcomes, emphasizing the importance of holistic process management.",
+      "source": "CIO"
     },
     {
-      "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
-      "link": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
-      "summary": "As the G20 summit convenes, world leaders are pressing AI companies to take responsibility for the cyber threats exacerbated by advanced AI technologies. The meeting highlights the urgent need for collaborative solutions to mitigate the risks posed by AI-driven cyberattacks.",
-      "source": "The Guardian Australia"
+      "title": "3 cool AI features you can try on your Apple Watch",
+      "link": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
+      "summary": "Apple has introduced several innovative AI features for the Apple Watch, enhancing user experience and functionality. These features leverage machine learning to provide personalized health insights and improve daily task management, showcasing Apple's commitment to integrating advanced technology into wearable devices.",
+      "source": "Engadget"
     }
   ]
 }
