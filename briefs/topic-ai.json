@@ -1,56 +1,56 @@
 {
-  "generatedAt": "2026-12-14T17:45:07.656Z",
+  "generatedAt": "2026-12-28T10:00:53.726Z",
   "topic": "AI",
-  "weekOf": "2026-12-14",
-  "lead": "AI continues to shape industries and everyday life, with major players like Apple and Google redefining their strategies and new challenges emerging around ethical use and infrastructure.",
+  "weekOf": "2026-12-28",
+  "lead": "Recent developments in artificial intelligence highlight a mix of regulatory actions, security concerns, and societal impacts as AI technologies evolve.",
   "stories": [
     {
-      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-      "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-      "summary": "In a recent interview, Apple CEO John Ternus emphasized the company's active engagement with AI, stating that he utilizes AI tools daily, beyond just Siri. He defended Apple's cautious approach to AI, highlighting the importance of meaningful technology rather than rushing to release features. Ternus aims for Apple's devices to excel with AI tools, even those developed by competitors.",
-      "source": "The Verge"
-    },
-    {
-      "title": "Over 280 cryptographers ask Anthropic and OpenAI to lift AI research limits",
-      "link": "https://thenextweb.com/news/cryptographers-anthropic-openai-open-letter-research-limits",
-      "summary": "In a significant move, over 280 cryptographers have urged Anthropic and OpenAI to remove restrictions on AI research related to encryption. This open letter, signed by notable figures in the cryptography field, advocates for more freedom in using AI to explore and advance encryption techniques, reflecting a growing concern over the limitations placed on AI research.",
+      "title": "Google bars Gemini from helping to break widely used encryption",
+      "link": "https://thenextweb.com/news/google-gemini-encryption-safeguards-carbon-neon",
+      "summary": "Google has implemented new safeguards on its Gemini AI models, Carbon and Neon, to prevent them from assisting in breaking encryption. This move follows similar actions by Anthropic and OpenAI, reflecting a growing concern over the potential misuse of AI in cybersecurity. The updated usage policy aims to enhance security and maintain trust in AI technologies.",
       "source": "The Next Web"
     },
     {
-      "title": "Your AI pilot works. Is your infrastructure ready for production?",
-      "link": "https://www.cio.com/article/4260515/your-ai-pilot-works-is-your-infrastructure-ready-for-production.html",
-      "summary": "Despite significant investments in AI, many enterprises struggle to transition from pilot projects to scalable solutions. Research indicates that a majority of AI proof-of-concept projects fail to reach production due to infrastructure and expertise limitations. Companies are increasingly looking to manage their own AI capabilities to gain control over costs and data privacy.",
-      "source": "CIO"
-    },
-    {
-      "title": "Gemini AI is getting a Muse-like agentic makeover",
-      "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-      "summary": "Google's Gemini AI is undergoing a transformation to enhance its functionality and user experience, aiming to compete with AI agents like Meta's Muse. The revamped Gemini will feature a new 'Agent' tab, designed to provide users with proactive assistance, marking Google's effort to catch up in the rapidly evolving AI landscape.",
-      "source": "The Verge"
-    },
-    {
-      "title": "Anthropic says Claude has settled the invariant subspace problem",
-      "link": "https://thenextweb.com/news/invariant-subspace-problem-anthropic-claude-counterexample",
-      "summary": "Anthropic's AI model, Claude, has reportedly solved a longstanding mathematical question known as the invariant subspace problem. This achievement showcases the potential of AI in tackling complex problems in mathematics, further establishing the capabilities of AI in research and theoretical advancements.",
+      "title": "China’s first AI law reaches lawmakers with special rules for ‘key AI’",
+      "link": "https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai",
+      "summary": "China has introduced a draft for its first national AI law, which categorizes AI technologies into various levels and types, with specific regulations for what it designates as 'key AI'. This legislative effort marks a significant step in formalizing the governance of AI technologies in China, aiming to address ethical and security concerns.",
       "source": "The Next Web"
     },
     {
-      "title": "Merriam-Webster’s 2026 Word of the Year Reminds Us That We Still Have Control in the Age of AI",
-      "link": "https://www.cnet.com/tech/services-and-software/merriam-websters-2026-word-of-the-year-agency-ai-human/",
-      "summary": "Merriam-Webster has chosen 'agency' as its word of the year, reflecting societal concerns about autonomy in the age of AI. The choice emphasizes the importance of human agency and the ability to exert control over one's actions amidst the rise of AI technologies that can influence behavior and decision-making.",
-      "source": "CNET"
+      "title": "Mistral confirms security incident hit Vibe sandboxes in early November",
+      "link": "https://thenextweb.com/news/mistral-vibe-sandbox-security-incident",
+      "summary": "Mistral has acknowledged a security breach that compromised its Vibe AI assistant's cloud sandboxes. The incident, which occurred in early November, raised alarms about the security of AI development environments, emphasizing the need for robust cybersecurity measures in the rapidly evolving AI landscape.",
+      "source": "The Next Web"
     },
     {
-      "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
-      "link": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
-      "summary": "As world leaders gather for the G20 summit, there is a strong call for AI companies to address the increasing threat of cyber-attacks enhanced by AI technologies. The meeting highlights the urgent need for collaboration between governments and tech giants to mitigate risks associated with AI-driven cyber threats.",
-      "source": "The Guardian"
+      "title": "Sam Altman is turning his Napa ranch into a prepper compound, NYT reports",
+      "link": "https://thenextweb.com/news/sam-altman-napa-ranch-prepper-compound",
+      "summary": "OpenAI CEO Sam Altman is reportedly fortifying his Napa Valley ranch with extensive off-grid resources, reflecting a growing trend among tech leaders to prepare for potential societal disruptions. This move raises questions about the implications of AI on societal stability and the preparedness of influential figures in the tech industry.",
+      "source": "The Next Web"
     },
     {
-      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-      "link": "https://arstechnica.com/tech-policy/2026/12/14/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-      "summary": "A disturbing trend has emerged where AI companies are acquiring data from bankrupt firms, raising ethical concerns about the treatment of employee data. The article discusses the implications of such practices and calls for regulatory measures to protect sensitive information in the wake of corporate failures.",
-      "source": "Ars Technica"
+      "title": "A slang term meaning AI took my job is word of the year in Japan",
+      "link": "https://mashable.com/tech/gyurareru-japan-word-of-the-year-2026",
+      "summary": "In Japan, a new slang term that translates to 'losing my job to AI' has been named the word of the year, highlighting the societal anxieties surrounding AI's impact on employment. This reflects a broader global sentiment as workers grapple with the implications of AI automation in various industries.",
+      "source": "Mashable"
+    },
+    {
+      "title": "Trump refuses to sign the AI chip bill but will let it become law",
+      "link": "https://thenextweb.com/news/trump-refuses-sign-ai-chip-bill-become-law-taiwan",
+      "summary": "Former President Donald Trump has opted not to sign a significant AI chip export control bill, allowing it to become law without his endorsement. This decision underscores the complex political landscape surrounding AI technology and its regulation, particularly in relation to international trade and security.",
+      "source": "The Next Web"
+    },
+    {
+      "title": "New poll finds U.S., Europe are pessimistic about AI",
+      "link": "https://mashable.com/tech/new-poll-pessimistic-about-ai-in-us-and-europe",
+      "summary": "Recent polling reveals a growing pessimism about AI among populations in the U.S. and Europe. Concerns about job displacement, privacy, and ethical implications of AI technologies are driving this sentiment, indicating a need for more public dialogue and regulatory frameworks to address these issues.",
+      "source": "Mashable"
+    },
+    {
+      "title": "Elon Musk's X may soon fill your feed with AI-generated articles",
+      "link": "https://mashable.com/tech/elon-musk-x-articles-all-users-ai-generated-content-problem",
+      "summary": "Elon Musk's social platform X is set to allow all users to access AI-generated articles, raising concerns about content authenticity and quality. This move could significantly alter the landscape of online media consumption and the role of AI in content creation.",
+      "source": "Mashable"
     }
   ]
 }
