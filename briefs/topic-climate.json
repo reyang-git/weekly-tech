@@ -1,7 +1,38 @@
 {
-  "generatedAt": "2026-12-21T09:18:09.110Z",
+  "generatedAt": "2026-12-28T10:00:59.449Z",
   "topic": "climate",
-  "weekOf": "2026-12-21",
-  "lead": "No recent articles found about climate this week.",
-  "stories": []
+  "weekOf": "2026-12-28",
+  "lead": "Climate change continues to impact various aspects of life, from agriculture to health, while innovative solutions are being developed to combat its effects.",
+  "stories": [
+    {
+      "title": "Climate Change Is Coming for Your Cup of Coffee",
+      "link": "https://www.wired.com/story/climate-change-is-coming-for-your-cup-of-coffee/",
+      "summary": "As climate change accelerates, the coffee industry faces significant threats. Rising temperatures and water scarcity are already diminishing coffee quality, with projections indicating further declines. This situation poses not only a risk to coffee lovers but also to the livelihoods of millions of farmers worldwide.",
+      "source": "Wired"
+    },
+    {
+      "title": "She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change",
+      "link": "https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/",
+      "summary": "Rachel Zaslow has dedicated her career to training midwives in Uganda, significantly lowering maternal mortality rates. However, the increasing impacts of climate change are jeopardizing these advancements, making pregnancies riskier and threatening the health of newborns. This story highlights the intersection of healthcare and environmental challenges.",
+      "source": "Wired"
+    },
+    {
+      "title": "Floating drones use UV light to clear US lakes of dangerous algae",
+      "link": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+      "summary": "In an innovative approach to combat harmful algal blooms, researchers have developed floating drones that utilize UV light to purify lake water. These blooms, exacerbated by climate change and agricultural practices, pose serious threats to aquatic ecosystems and public health. The drones represent a promising technological solution to a growing environmental issue.",
+      "source": "The Guardian"
+    },
+    {
+      "title": "Floating drones use UV light to clear US lakes of dangerous algae",
+      "link": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
+      "summary": "Researchers in Ohio are employing autonomous drones equipped with UV light to tackle the issue of toxic algal blooms in lakes, a problem worsened by climate change. This innovative technology aims to reduce reliance on harmful chemicals traditionally used for treatment, showcasing a sustainable approach to environmental management.",
+      "source": "The Guardian Australia"
+    },
+    {
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "summary": "The Trump administration has approved a controversial plan for deep-sea mining, raising concerns about environmental impacts amid ongoing international negotiations for regulatory standards. Critics argue that this move could lead to significant ecological damage, highlighting the tension between resource extraction and environmental preservation in the context of climate change.",
+      "source": "The Verge"
+    }
+  ]
 }
