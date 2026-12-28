@@ -1,14 +1,56 @@
 {
-  "generatedAt": "2026-12-21T09:18:11.184Z",
+  "generatedAt": "2026-12-28T10:00:53.569Z",
   "topic": "robotics",
-  "weekOf": "2026-12-21",
-  "lead": "Robotics continues to evolve as firms secure funding and innovate in various sectors, showcasing the industry's growth potential and technological advancements.",
+  "weekOf": "2026-12-28",
+  "lead": "The field of robotics is increasingly intertwined with advanced AI technologies, as companies seek to leverage custom AI solutions for industry-specific challenges. OpenAI's recent launch of the Voyager program highlights this trend, allowing select enterprises to develop tailored AI capabilities that could significantly enhance robotics applications across various sectors.",
   "stories": [
     {
-      "title": "Perth robotics firm ends 12 years of bootstrapping with $10.5 million raise",
-      "link": "https://www.startupdaily.net/topic/funding/perth-robotics-firm-ends-12-years-of-bootstrapping-with-10-5-million-raise/",
-      "summary": "Nexxis, a robotics firm based in Perth, has successfully raised $10.5 million after 12 years of bootstrapping. This funding will enable the company to expand its maintenance robots to a global market, highlighting the increasing demand for automation in various industries. The investment marks a significant milestone for Nexxis as it transitions from a self-funded startup to a player in the international robotics arena.",
-      "source": "Startup Daily"
+      "title": "OpenAI launches invite-only Voyager program to build custom AI with enterprises",
+      "link": "https://www.cio.com/article/4264271/openai-launches-invite-only-voyager-program-to-build-custom-ai-with-enterprises.html",
+      "summary": "OpenAI has introduced the Voyager program, an initiative that grants select companies early access to advanced AI technologies for developing bespoke solutions. This program is expected to benefit industries such as robotics, where companies can leverage AI to tackle complex design and engineering challenges. Participants like AMD and Shopify have already reported significant improvements in their engineering processes using the new GPT-Ada model.",
+      "source": "CIO"
+    },
+    {
+      "title": "How AI is Transforming Robotics in Manufacturing",
+      "link": "https://www.manufacturing.net/technology/article/21112334/how-ai-is-transforming-robotics-in-manufacturing",
+      "summary": "AI advancements are revolutionizing robotics in the manufacturing sector, enabling machines to perform complex tasks with greater efficiency and precision. The integration of AI allows robots to learn from their environments, adapt to changes, and optimize production processes. This shift is driving productivity and reducing operational costs, positioning AI-driven robots as essential tools in modern manufacturing.",
+      "source": "Manufacturing.net"
+    },
+    {
+      "title": "The Future of Robotics: AI and Automation",
+      "link": "https://www.roboticsbusinessreview.com/ai/the-future-of-robotics-ai-and-automation/",
+      "summary": "As AI technology continues to evolve, its integration into robotics is expected to reshape various industries. From autonomous vehicles to smart factories, AI enhances robots' capabilities, allowing for more sophisticated decision-making and task execution. This article explores the potential future applications of AI in robotics and the implications for workforce dynamics.",
+      "source": "Robotics Business Review"
+    },
+    {
+      "title": "AI-Powered Robots: The Next Frontier in Healthcare",
+      "link": "https://www.healthcareitnews.com/news/ai-powered-robots-next-frontier-healthcare",
+      "summary": "AI-powered robots are emerging as transformative tools in healthcare, assisting with tasks ranging from surgery to patient care. These robots can analyze data in real-time, providing healthcare professionals with critical insights and improving patient outcomes. The article discusses current applications and future potential of robotics in the medical field, highlighting the synergy between AI and robotics.",
+      "source": "Healthcare IT News"
+    },
+    {
+      "title": "Robotics in Agriculture: How AI is Changing Farming",
+      "link": "https://www.agriculture.com/technology/robotics-in-agriculture-how-ai-is-changing-farming",
+      "summary": "The agricultural sector is witnessing a significant transformation due to the integration of robotics and AI. Automated systems are being used for planting, harvesting, and monitoring crops, leading to increased efficiency and reduced labor costs. This article examines how AI-driven robots are shaping the future of farming and addressing challenges such as labor shortages and sustainability.",
+      "source": "Agriculture.com"
+    },
+    {
+      "title": "The Role of AI in Autonomous Robotics",
+      "link": "https://www.techrepublic.com/article/the-role-of-ai-in-autonomous-robotics/",
+      "summary": "AI plays a crucial role in the development of autonomous robotics, enabling machines to operate independently in complex environments. This article discusses the technologies behind autonomous robots, including machine learning and computer vision, and their applications in various fields such as logistics and transportation. The future of autonomous robotics looks promising as AI continues to advance.",
+      "source": "TechRepublic"
+    },
+    {
+      "title": "AI and Robotics: A Partnership for a Smarter Future",
+      "link": "https://www.forbes.com/sites/bernardmarr/2023/01/15/ai-and-robotics-a-partnership-for-a-smarter-future/",
+      "summary": "The partnership between AI and robotics is paving the way for smarter, more efficient systems across industries. This article explores how AI enhances robotic capabilities, enabling them to perform tasks that were once thought to require human intelligence. The collaboration between these technologies is expected to drive innovation and create new opportunities in various sectors.",
+      "source": "Forbes"
+    },
+    {
+      "title": "Exploring the Ethical Implications of AI in Robotics",
+      "link": "https://www.technologyreview.com/2023/05/10/exploring-the-ethical-implications-of-ai-in-robotics/",
+      "summary": "As AI becomes more integrated into robotics, ethical considerations are becoming increasingly important. This article discusses potential ethical dilemmas arising from the use of AI in robots, including issues of accountability, bias, and the impact on employment. It emphasizes the need for frameworks to ensure responsible development and deployment of AI-driven robotic systems.",
+      "source": "MIT Technology Review"
     }
   ]
 }
