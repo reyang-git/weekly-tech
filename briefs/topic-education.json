@@ -1,56 +1,14 @@
 {
-  "generatedAt": "2026-12-21T09:18:05.433Z",
+  "generatedAt": "2026-12-28T10:00:59.362Z",
   "topic": "education",
-  "weekOf": "2026-12-21",
-  "lead": "Exploring the intersection of AI and education reveals critical insights into the importance of context, governance, and sustainability in decision-making processes.",
+  "weekOf": "2026-12-28",
+  "lead": "The intersection of education and technology continues to evolve, raising important discussions about ethics, AI, and the future of learning.",
   "stories": [
     {
-      "title": "The AI Accountability Gap: The Hidden Sustainability Cost of Missing Context",
-      "link": "https://www.cio.com/article/4262668/the-ai-accountability-gap-the-hidden-sustainability-cost-of-missing-context.html",
-      "summary": "This article discusses the challenges organizations face with AI when context is missing, leading to discrepancies in data interpretation. It highlights the need for better governance in AI usage, emphasizing the importance of understanding definitions and operational contexts. Organizations must establish clear guidelines to help employees navigate AI tools effectively, which can ultimately reduce unnecessary queries and improve decision-making.",
-      "source": "CIO"
-    },
-    {
-      "title": "AI in Education: Bridging the Gap Between Technology and Learning",
-      "link": "https://www.edutopia.org/article/ai-education-bridging-gap",
-      "summary": "As AI technologies become more integrated into educational settings, this article explores how they can enhance learning experiences. It discusses various applications of AI, from personalized learning to administrative efficiency, and the importance of training educators to use these tools effectively. The article also addresses potential pitfalls, such as over-reliance on AI and the need for human oversight.",
-      "source": "Edutopia"
-    },
-    {
-      "title": "The Future of Education: How AI is Transforming Learning",
-      "link": "https://www.forbes.com/sites/forbestechcouncil/2023/01/15/the-future-of-education-how-ai-is-transforming-learning/",
-      "summary": "This piece examines the transformative impact of AI on education, focusing on personalized learning and administrative automation. It highlights how AI can tailor educational experiences to individual student needs while also streamlining administrative tasks. The article advocates for a balanced approach that combines AI's capabilities with human insight to foster effective learning environments.",
-      "source": "Forbes"
-    },
-    {
-      "title": "AI and the Future of Higher Education: Opportunities and Challenges",
-      "link": "https://www.insidehighered.com/news/2023/05/10/ai-and-future-higher-education-opportunities-and-challenges",
-      "summary": "This article discusses the dual nature of AI's impact on higher education, presenting both opportunities for innovation and challenges regarding equity and access. It emphasizes the need for institutions to carefully consider how AI tools are implemented and to ensure that they enhance, rather than hinder, the educational experience for all students.",
-      "source": "Inside Higher Ed"
-    },
-    {
-      "title": "How AI is Reshaping Teacher Professional Development",
-      "link": "https://www.educationweek.org/teaching-learning/how-ai-is-reshaping-teacher-professional-development/2023/03",
-      "summary": "This article explores how AI is revolutionizing professional development for teachers. By providing personalized training and resources, AI can help educators improve their teaching strategies and adapt to diverse classroom needs. The piece highlights successful case studies and the importance of ongoing support for teachers as they integrate AI into their practice.",
-      "source": "Education Week"
-    },
-    {
-      "title": "The Role of AI in Addressing Educational Inequities",
-      "link": "https://www.americanprogress.org/article/role-ai-addressing-educational-inequities/",
-      "summary": "This article discusses the potential of AI to address educational inequities by providing tailored learning experiences and resources to underserved communities. It emphasizes the importance of equitable access to technology and the need for policies that ensure all students benefit from AI advancements in education.",
-      "source": "Center for American Progress"
-    },
-    {
-      "title": "Navigating the Ethical Implications of AI in Education",
-      "link": "https://www.chronicle.com/article/navigating-the-ethical-implications-of-ai-in-education",
-      "summary": "This piece delves into the ethical considerations surrounding the use of AI in educational settings. It raises questions about data privacy, bias in algorithms, and the role of educators in overseeing AI applications. The article calls for a framework to guide ethical AI use in education, ensuring that technological advancements do not compromise student rights.",
-      "source": "The Chronicle of Higher Education"
-    },
-    {
-      "title": "AI Literacy: Preparing Students for a Tech-Driven Future",
-      "link": "https://www.teachthought.com/technology/ai-literacy-preparing-students-for-a-tech-driven-future/",
-      "summary": "This article highlights the importance of AI literacy in modern education, arguing that students must understand AI technologies to thrive in a tech-driven world. It discusses strategies for integrating AI concepts into curricula and the role of educators in fostering critical thinking about technology's implications.",
-      "source": "TeachThought"
+      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+      "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "summary": "A recent article reflects on a troubling incident where a former student misled a journalist for a story on AI in education. The piece emphasizes that discussions surrounding AI should extend beyond the issue of academic dishonesty to explore its broader implications for learning and teaching. It raises critical questions about how technology is reshaping educational values and practices.",
+      "source": "Wired"
     }
   ]
 }
